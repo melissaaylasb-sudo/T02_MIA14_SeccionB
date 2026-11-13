@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "seed": 42,
+  "repeticiones": 100,
+  "modelo": {
+    "modelo": "XGBoost",
+    "representacion": "A",
+    "MAE_configuracion_N": 11.513591390756464,
+    "criterio": "Menor MAE OOF por configuración entre cuatro árboles y A/B; selección exploratoria"
+  },
+  "metodo": "permutacion marginal cruzada OOF; donantes X globales, receptor con modelo externo",
+  "grupos": {
+    "arquitectura": [
+      "n_cells_Y",
+      "Fiber_total_length",
+      "Pivot_total_number"
+    ],
+    "volumenes": [
+      "Fiber_total_volume",
+      "Pivot_total_volume",
+      "Sample_total_volume"
+    ],
+    "arquitectura_y_volumenes": [
+      "n_cells_Y",
+      "Fiber_total_length",
+      "Pivot_total_number",
+      "Fiber_total_volume",
+      "Pivot_total_volume",
+      "Sample_total_volume"
+    ]
+  },
+  "nota": "percentiles Monte Carlo, no intervalos poblacionales",
+  "baseline_sha256": "6c11cf94e29c2468d6fb4d44dda4f9afef7a0b69a7b246d8c0af90a548fe0f06"
+}

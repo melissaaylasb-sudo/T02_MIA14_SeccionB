@@ -1,0 +1,27 @@
+protocolo,tipo,variable_grupo,etiqueta,delta_MAE_media_N,delta_MAE_DE_N,p05_N,p95_N,fraccion_positiva,n_repeticiones
+configuracion,variable,n_cells_Y,Número de celdas en Y,45.826302933208765,8.11444399580813,33.146618784390974,57.35375708183875,1.0,100
+configuracion,variable,Fiber_height,Altura de fibra,-0.0065607452392571555,0.09230893426444976,-0.128277998704176,0.1553717393141536,0.4,100
+configuracion,variable,Fiber_base,Ancho de fibra,1.0914999236473681,0.7432756206831167,-0.17077833322378133,2.279765473585862,0.9,100
+configuracion,variable,Fiber_total_length,Longitud total de fibras,0.0,0.0,0.0,0.0,0.0,100
+configuracion,variable,Fiber_total_volume,Volumen total de fibras,0.23944693979116582,0.21622663522480012,-0.11882190410907434,0.5676578110914967,0.86,100
+configuracion,variable,Pivot_height,Altura de pivote,-0.14340758279653576,0.30520525207889965,-0.5802167487511249,0.4438275404710053,0.27,100
+configuracion,variable,Pivot_radius,Radio de pivote,0.0,0.0,0.0,0.0,0.0,100
+configuracion,variable,Pivot_total_number,Número total de pivotes,0.0,0.0,0.0,0.0,0.0,100
+configuracion,variable,Pivot_total_volume,Volumen total de pivotes,0.0,0.0,0.0,0.0,0.0,100
+configuracion,variable,Sample_total_volume,Volumen declarado del espécimen,0.5704685447105995,0.72851161860486,-0.6992026367187509,1.7516963788546056,0.77,100
+configuracion,grupo,arquitectura,Arquitectura,45.826302933208765,8.11444399580813,33.146618784390974,57.35375708183875,1.0,100
+configuracion,grupo,volumenes,Volúmenes declarados,0.6296112388023958,0.7900364483849386,-0.7778887739915109,1.8821726760864252,0.83,100
+configuracion,grupo,arquitectura_y_volumenes,Arquitectura y volúmenes,48.04405248190073,8.50611142220259,33.855354250394385,59.70094304833046,1.0,100
+familia,variable,n_cells_Y,Número de celdas en Y,21.767014813701913,4.867710731479698,13.852840268648581,30.343985490065347,1.0,100
+familia,variable,Fiber_height,Altura de fibra,-0.003945558988131665,0.009479694692203847,-0.017934359036964054,0.008967179518478474,0.21,100
+familia,variable,Fiber_base,Ancho de fibra,0.4354253680889409,0.43500608916273326,-0.23083534240722764,1.1165228330172006,0.83,100
+familia,variable,Fiber_total_length,Longitud total de fibras,0.0,0.0,0.0,0.0,0.0,100
+familia,variable,Fiber_total_volume,Volumen total de fibras,-2.68512464963473,0.5934837414318455,-3.575511917701138,-1.6494354981642496,0.0,100
+familia,variable,Pivot_height,Altura de pivote,0.01717026637150532,0.08000754217146883,-0.07838599865253462,0.14930666410005955,0.36,100
+familia,variable,Pivot_radius,Radio de pivote,0.0,0.0,0.0,0.0,0.0,100
+familia,variable,Pivot_total_number,Número total de pivotes,0.0,0.0,0.0,0.0,0.0,100
+familia,variable,Pivot_total_volume,Volumen total de pivotes,0.0,0.0,0.0,0.0,0.0,100
+familia,variable,Sample_total_volume,Volumen declarado del espécimen,-0.1565120776836706,0.40825777121787077,-0.8368061212392977,0.491005075894865,0.39,100
+familia,grupo,arquitectura,Arquitectura,21.767014813701913,4.867710731479698,13.852840268648581,30.343985490065347,1.0,100
+familia,grupo,volumenes,Volúmenes declarados,-2.8979910856980564,0.7901729733985103,-4.27781958946815,-1.7423946233896144,0.0,100
+familia,grupo,arquitectura_y_volumenes,Arquitectura y volúmenes,19.88393789731538,4.716192970021579,12.192815174983096,28.054432977529668,1.0,100
