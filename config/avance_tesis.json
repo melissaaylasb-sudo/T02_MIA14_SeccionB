@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "fecha": "2026-11-27",
+  "base": "fb81ff8c3c538b5f93a907ccfed45ac580051dc6",
+  "objetivo": "First_Failure_Load_N",
+  "semilla_busqueda": 73129,
+  "semilla_modelo": 42,
+  "semillas_sensibilidad": [73129, 104729],
+  "semilla_permutacion": 73129,
+  "ensayos": 50,
+  "variantes": ["A", "B_h3", "B_b3", "B", "S"],
+  "espacio_xgboost": {
+    "n_estimators": [40, 240, 20],
+    "learning_rate": [0.01, 0.2],
+    "max_depth": [1, 3],
+    "min_child_weight": [1, 6],
+    "subsample": [0.7, 1.0],
+    "colsample_bytree": [0.7, 1.0],
+    "reg_alpha": [0.0, 10.0],
+    "reg_lambda": [0.1, 30.0]
+  },
+  "alternativas": ["Ridge_compacto", "SVR_compacto"],
+  "espacio_ridge": {"alpha": [0.0001, 1000.0]},
+  "espacio_svr": {"C": [1.0, 1000.0], "epsilon": [0.1, 10.0], "gamma": [0.001, 1.0]},
+  "metrica_interna": "MAE de predicciones internas agrupadas por observacion",
+  "criterio_adopcion": {
+    "mejora_MAE_N_vs_media_y_vs_xgb_inicial": 1.0,
+    "fraccion_grupos_mejora_min_exclusivo": 0.5,
+    "RMSE_no_empeora_vs_ambas_referencias": true,
+    "MAE_familia_no_empeora_vs_xgb_inicial": true,
+    "justificacion": "Regla descriptiva predefinida del sprint; 1 N no es una tolerancia mecanica validada."
+  },
+  "sensibilidad": "Reajustar los mismos parametros y representaciones externos con semillas adicionales; no reoptimizar ni elegir la mejor semilla.",
+  "alternativas_condicion": "Ejecutar si ni XGB_A_TPE ni XGB_FE_TPE cumplen el criterio de adopcion; seleccionar entre las dos alternativas con CV interna fija y optimizar solo la elegida en cada train externo.",
+  "desempate": "Diferencia MAE <=1e-10: orden declarado, con A primero; ensayo de menor numero.",
+  "sin_early_stopping": true,
+  "sin_pruning": true
+}
