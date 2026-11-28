@@ -1,0 +1,8 @@
+{
+  "procedimiento": "XGB_A_TPE",
+  "semilla": 73129,
+  "repeticiones": 40,
+  "donantes": "X global o dentro de Y; modelo entrenado sin el receptor externo",
+  "limite": "Sensibilidad descriptiva; no PFI dentro del fold ni causalidad. Percentiles Monte Carlo, no intervalos poblacionales.",
+  "tiempo_s": 21.80857570000012
+}

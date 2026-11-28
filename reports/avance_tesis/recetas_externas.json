@@ -1,0 +1,5551 @@
+[
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Lineal_historica",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "Lineal",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_inicial",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_h3_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B_h3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_b3_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_B_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_S_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.050732592391505626,
+      "max_depth": 2,
+      "min_child_weight": 5,
+      "subsample": 0.9991763667623007,
+      "colsample_bytree": 0.977293855117501,
+      "reg_alpha": 4.2533465666492365,
+      "reg_lambda": 0.1309865747059756
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.0707364184282514,
+      "max_depth": 1,
+      "min_child_weight": 6,
+      "subsample": 0.9945392021679,
+      "colsample_bytree": 0.8518748053175519,
+      "reg_alpha": 0.6235522622455061,
+      "reg_lambda": 0.18303746288253508
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 3
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.049803485013344695,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9997901191300971,
+      "colsample_bytree": 0.8427428303982316,
+      "reg_alpha": 6.476786791350432,
+      "reg_lambda": 3.01065061977434
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.04278826309582594,
+      "max_depth": 2,
+      "min_child_weight": 4,
+      "subsample": 0.9836026294944882,
+      "colsample_bytree": 0.9621280583966016,
+      "reg_alpha": 7.163248752048772,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 3
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 3
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 2,
+      "min_child_weight": 3
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.042355506918245765,
+      "max_depth": 1,
+      "min_child_weight": 4,
+      "subsample": 0.9153639598795749,
+      "colsample_bytree": 0.9882183326874787,
+      "reg_alpha": 2.9738189490553855,
+      "reg_lambda": 0.10563519356469378
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_FE_TPE",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.014017750737873548,
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "subsample": 0.9989165171549514,
+      "colsample_bytree": 0.9722404765562049,
+      "reg_alpha": 5.877728362293676,
+      "reg_lambda": 10.836512901777654
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_grid_observacion",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "max_depth": 1,
+      "min_child_weight": 1
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0005203422003743089
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0004999241253113454
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0012813135900545981
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 992.8658556133977,
+      "epsilon": 0.5977908439385345,
+      "gamma": 0.03434592391370458
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 612.3932075395023,
+      "epsilon": 7.0983822136763015,
+      "gamma": 0.08107668485510292
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 237.41770466078685,
+      "epsilon": 3.626390287483561,
+      "gamma": 0.053158349109416934
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0005466284545477505
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0009519738782561692
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0006444875492392886
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 971.2129992640507,
+      "epsilon": 0.20257990398039868,
+      "gamma": 0.017042529137188046
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0028387800030677058
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.01026164716719579
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.001180295185879109
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0019049456250909045
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0014649715308761638
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.00010260714954933115
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "alpha": 0.0006521709984604628
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 984.1662864257681,
+      "epsilon": 0.23417600252473514,
+      "gamma": 0.02512562740593437
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 2.692251926370768,
+      "epsilon": 9.99545823486636,
+      "gamma": 0.08070807176100989
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Ridge_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "Ridge_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "SVR_compacto_fijo",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 42
+  },
+  {
+    "procedimiento": "Alternativa_TPE",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "SVR_compacto",
+    "variante": "compacta",
+    "parametros": {
+      "C": 222.4870234318843,
+      "epsilon": 0.4558775834420885,
+      "gamma": 0.0010738542913225106
+    },
+    "semilla": 42
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.050732592391505626,
+      "max_depth": 2,
+      "min_child_weight": 5,
+      "subsample": 0.9991763667623007,
+      "colsample_bytree": 0.977293855117501,
+      "reg_alpha": 4.2533465666492365,
+      "reg_lambda": 0.1309865747059756
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.0707364184282514,
+      "max_depth": 1,
+      "min_child_weight": 6,
+      "subsample": 0.9945392021679,
+      "colsample_bytree": 0.8518748053175519,
+      "reg_alpha": 0.6235522622455061,
+      "reg_lambda": 0.18303746288253508
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.049803485013344695,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9997901191300971,
+      "colsample_bytree": 0.8427428303982316,
+      "reg_alpha": 6.476786791350432,
+      "reg_lambda": 3.01065061977434
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.042355506918245765,
+      "max_depth": 1,
+      "min_child_weight": 4,
+      "subsample": 0.9153639598795749,
+      "colsample_bytree": 0.9882183326874787,
+      "reg_alpha": 2.9738189490553855,
+      "reg_lambda": 0.10563519356469378
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.050732592391505626,
+      "max_depth": 2,
+      "min_child_weight": 5,
+      "subsample": 0.9991763667623007,
+      "colsample_bytree": 0.977293855117501,
+      "reg_alpha": 4.2533465666492365,
+      "reg_lambda": 0.1309865747059756
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.0707364184282514,
+      "max_depth": 1,
+      "min_child_weight": 6,
+      "subsample": 0.9945392021679,
+      "colsample_bytree": 0.8518748053175519,
+      "reg_alpha": 0.6235522622455061,
+      "reg_lambda": 0.18303746288253508
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.049803485013344695,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9997901191300971,
+      "colsample_bytree": 0.8427428303982316,
+      "reg_alpha": 6.476786791350432,
+      "reg_lambda": 3.01065061977434
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_A_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.042355506918245765,
+      "max_depth": 1,
+      "min_child_weight": 4,
+      "subsample": 0.9153639598795749,
+      "colsample_bytree": 0.9882183326874787,
+      "reg_alpha": 2.9738189490553855,
+      "reg_lambda": 0.10563519356469378
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.04278826309582594,
+      "max_depth": 2,
+      "min_child_weight": 4,
+      "subsample": 0.9836026294944882,
+      "colsample_bytree": 0.9621280583966016,
+      "reg_alpha": 7.163248752048772,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_73129",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.014017750737873548,
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "subsample": 0.9989165171549514,
+      "colsample_bytree": 0.9722404765562049,
+      "reg_alpha": 5.877728362293676,
+      "reg_lambda": 10.836512901777654
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.02253342708208967,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9991260556422243,
+      "colsample_bytree": 0.9858274852129881,
+      "reg_alpha": 7.984545737330777,
+      "reg_lambda": 0.9419192700918937
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1407871825896872,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8591899448408953,
+      "colsample_bytree": 0.8178628704750227,
+      "reg_alpha": 7.569624626613141,
+      "reg_lambda": 0.2421336938904941
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.1602029939147247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9570882478958318,
+      "colsample_bytree": 0.9802109078103638,
+      "reg_alpha": 9.508022920527816,
+      "reg_lambda": 0.35093198808926923
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.11571166630526727,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.8172031133463508,
+      "colsample_bytree": 0.9208786546607967,
+      "reg_alpha": 4.246038409557224,
+      "reg_lambda": 8.485277198071957
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.1257021610506959,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9529127001824622,
+      "colsample_bytree": 0.7893406513222084,
+      "reg_alpha": 4.253278093511511,
+      "reg_lambda": 0.30634995353956873
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.12557028708865234,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.9997210249931168,
+      "colsample_bytree": 0.9447414054951614,
+      "reg_alpha": 3.520367491083792,
+      "reg_lambda": 16.663762963485798
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 60,
+      "learning_rate": 0.08261210017807631,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9614623843298122,
+      "colsample_bytree": 0.8762966019417522,
+      "reg_alpha": 7.386359086191454,
+      "reg_lambda": 3.1551089259459633
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 200,
+      "learning_rate": 0.09912569333663454,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9998968803959299,
+      "colsample_bytree": 0.8488762131982768,
+      "reg_alpha": 7.777363486337687,
+      "reg_lambda": 0.42560642007336086
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "familia": "XGBoost",
+    "variante": "B_b3",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.04278826309582594,
+      "max_depth": 2,
+      "min_child_weight": 4,
+      "subsample": 0.9836026294944882,
+      "colsample_bytree": 0.9621280583966016,
+      "reg_alpha": 7.163248752048772,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.025775612889649694,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9579092635273446,
+      "colsample_bytree": 0.7399568235396794,
+      "reg_alpha": 6.905922368243331,
+      "reg_lambda": 1.1951794064623447
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 80,
+      "learning_rate": 0.08216570618428189,
+      "max_depth": 2,
+      "min_child_weight": 3,
+      "subsample": 0.9612360734866302,
+      "colsample_bytree": 0.9650645051690141,
+      "reg_alpha": 0.6968294844139878,
+      "reg_lambda": 8.197169585433944
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.06679038567992125,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9868536535093981,
+      "colsample_bytree": 0.78922174927964,
+      "reg_alpha": 2.7847504742560343,
+      "reg_lambda": 0.1425387362074777
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.057063008155089745,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9835112908852807,
+      "colsample_bytree": 0.8396686427623773,
+      "reg_alpha": 4.8818943402698665,
+      "reg_lambda": 0.2456289238060759
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 140,
+      "learning_rate": 0.041525850936457505,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "subsample": 0.9996620809213973,
+      "colsample_bytree": 0.998792643481461,
+      "reg_alpha": 6.38837445463661,
+      "reg_lambda": 0.7967346832443609
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "familia": "XGBoost",
+    "variante": "A",
+    "parametros": {
+      "n_estimators": 120,
+      "learning_rate": 0.03036061539109247,
+      "max_depth": 3,
+      "min_child_weight": 1,
+      "subsample": 0.9568531556226574,
+      "colsample_bytree": 0.8423245749099564,
+      "reg_alpha": 9.847623874473044,
+      "reg_lambda": 0.4033349380493129
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "familia": "XGBoost",
+    "variante": "B",
+    "parametros": {
+      "n_estimators": 100,
+      "learning_rate": 0.16732828541824785,
+      "max_depth": 2,
+      "min_child_weight": 6,
+      "subsample": 0.8605298568179215,
+      "colsample_bytree": 0.7444560997761128,
+      "reg_alpha": 9.209226230088191,
+      "reg_lambda": 1.2984076254014936
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 240,
+      "learning_rate": 0.13643458365186226,
+      "max_depth": 3,
+      "min_child_weight": 6,
+      "subsample": 0.8650665994924096,
+      "colsample_bytree": 0.7683833356129834,
+      "reg_alpha": 1.9990826175336418,
+      "reg_lambda": 0.3023795935836552
+    },
+    "semilla": 104729
+  },
+  {
+    "procedimiento": "XGB_FE_TPE_semilla_104729",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "familia": "XGBoost",
+    "variante": "S",
+    "parametros": {
+      "n_estimators": 160,
+      "learning_rate": 0.014017750737873548,
+      "max_depth": 3,
+      "min_child_weight": 5,
+      "subsample": 0.9989165171549514,
+      "colsample_bytree": 0.9722404765562049,
+      "reg_alpha": 5.877728362293676,
+      "reg_lambda": 10.836512901777654
+    },
+    "semilla": 104729
+  }
+]

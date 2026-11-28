@@ -1,0 +1,9 @@
+Control,Hallazgo,Decisión
+Fuente MATLAB y tabla de modelado,Valores equivalentes,Sin cambios numéricos
+Identificadores y geometrías repetidas,No detectados,No eliminar observaciones
+Ausencias geométricas,No detectadas en la tabla modelada,Mediana aprendida dentro de train como salvaguarda
+Radio de pivote,Constante,Filtro de varianza dentro de train
+Volumen de fibras + pivotes,Rango 6524.01–6524.01 mm³,Dependencia; no equivale a volumen CAD
+Discrepancias tesis / MATLAB / CAD,Pendientes de conciliación,No corregir sin evidencia
+Primera falla y carga terminal,Definición operacional por aclarar,Conservar objetivo publicado; excluir carga terminal de X
+Datos adicionales,Compatibilidad no verificada,No incorporar observaciones ni datos sintéticos
