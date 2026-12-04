@@ -1,0 +1,3 @@
+candidato,referencia,delta_MAE_N,delta_RMSE_N,grupos_mejora_pct,cumple_nominal,delta_MAE_familia_vs_XGB_N,adoptar
+Seleccion_TPE,Media_por_nivel,4.561650332113362,6.09031213989288,29.166666666666668,False,23.391503302653312,False
+Seleccion_TPE,XGB_A_inicial,3.1740960292689926,3.3300336811784756,37.5,False,23.391503302653312,False

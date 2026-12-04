@@ -1,0 +1,63 @@
+{
+  "modelo": "PG_parsimoniosa",
+  "variante": "A",
+  "parametros": {
+    "cruce": 0.5931044067898115,
+    "estrategia": "parsimoniosa",
+    "funciones": "ampliadas",
+    "generaciones": 16,
+    "mutacion": 0.2055295740366224,
+    "nodos_maximos": 47,
+    "penalizacion": 0.0007183147532628939,
+    "poblacion": 96,
+    "profundidad": 3,
+    "semilla": 73129,
+    "tolerancia": 0.05,
+    "torneo": 4
+  },
+  "media_y_N": 126.11846153846153,
+  "escala_y_N": 58.74839838683052,
+  "variables": [
+    "celdas_y",
+    "altura_fibra",
+    "ancho_fibra",
+    "longitud_fibras",
+    "volumen_fibras",
+    "altura_pivote",
+    "numero_pivotes",
+    "volumen_pivotes",
+    "volumen_probeta"
+  ],
+  "medias_X": [
+    5.038461538461538,
+    1.1999999999999997,
+    1.7638461538461538,
+    3216.3249999999994,
+    6353.310384615383,
+    1.2076923076923074,
+    177.3846153846154,
+    170.69961538461536,
+    6400.0599999999995
+  ],
+  "escalas_X": [
+    0.8076923076923077,
+    0.1664100588675687,
+    0.304909531640464,
+    420.57779843055465,
+    56.5564619501046,
+    0.16153846153846152,
+    51.86971617062601,
+    56.55646195010441,
+    157.25733217588595
+  ],
+  "expresion": "producto(ARG6, division(ARG6, ARG0))",
+  "nodos": 5,
+  "profundidad": 2,
+  "frente": [
+    {
+      "expresion": "producto(ARG6, division(ARG6, ARG0))",
+      "MAE_train_escalado": 0.18846277678848494,
+      "nodos": 5
+    }
+  ]
+}

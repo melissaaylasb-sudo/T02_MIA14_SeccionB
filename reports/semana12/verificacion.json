@@ -1,0 +1,29 @@
+{
+  "estado": "verificado",
+  "reservas_sin_solapamiento": true,
+  "normalizacion_objetivo_solo_train": true,
+  "presupuesto_completo": true,
+  "seleccion_solo_interna": true,
+  "metricas_recalculadas": true,
+  "referencias_reproducidas": true,
+  "shap_aditivo": true,
+  "antecedentes_intactos": true,
+  "un_notebook_nuevo": true,
+  "figuras": 13,
+  "versiones": {
+    "numpy": "2.5.2",
+    "pandas": "2.3.0",
+    "scikit-learn": "1.7.0",
+    "deap": "1.4.3",
+    "optuna": "4.5.0",
+    "shap": "0.48.0",
+    "nbclient": "0.11.0"
+  },
+  "huellas": {
+    "config/semana12.json": "10ad07de99fb5714efce9a9667d40e13aa71ca6124bb86c6c182e1b576635344",
+    "src/semana12_modelos.py": "f956ff5cd215a13eefc4367d7381d72c8d66e66abc0c5ecb8277f72ee6913f8a",
+    "src/semana12_estudio.py": "cf1a4806b4db5c94eff9edc0c46fef9b343e197aee6ef6e6df48a59f4aeb0978",
+    "src/semana12_diagnosticos.py": "2a4c8fc3918b3a4ade76e6192ea70b02fc2d8b8b477d1a3d4d01204c18f91c36",
+    "reports/semana12/predicciones.csv": "6cfdd96d6927552eaf2964542598e787bc10b51edeb3e4ae71e6360ab56799e6"
+  }
+}

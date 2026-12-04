@@ -1,0 +1,158 @@
+[
+  {
+    "celda": "cargar-resultados",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "vista-importaciones",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "tabla-referencias",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "tabla-baselines",
+    "ejecutada": true,
+    "figuras": 2,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-baselines",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "evolucion-genetica",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-evolucion",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "curva-optuna",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-optuna",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "seleccion-modelos",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-tuning",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "grafica-semillas",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-semillas",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "graficas-errores",
+    "ejecutada": true,
+    "figuras": 2,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-errores",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "grafica-grupos",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-grupos",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "grafica-brecha",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-brecha",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "arquitecturas",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-receta",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "calculo-importancia",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-importancia",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "calculo-shap",
+    "ejecutada": true,
+    "figuras": 1,
+    "errores": []
+  },
+  {
+    "celda": "interpretacion-shap",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  },
+  {
+    "celda": "resultados-finales",
+    "ejecutada": true,
+    "figuras": 0,
+    "errores": []
+  }
+]

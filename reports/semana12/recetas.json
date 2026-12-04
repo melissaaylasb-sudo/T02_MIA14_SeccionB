@@ -1,0 +1,3395 @@
+[
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__A",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_parsimoniosa__compacta",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "PG_parsimoniosa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__A",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "PG_pareto__compacta",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "PG_pareto",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__A",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_una_capa__compacta",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__A",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Red_dos_capas__compacta",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.1908805266153302
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.3287172588825234
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "tolerancia": 0.06938765504697564
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6848928503372795,
+      "mutacion": 0.11416914863139195,
+      "penalizacion": 0.00033777758425009783
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.7000275204915947
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.5776471955410258,
+      "mutacion": 0.10816532968055095,
+      "penalizacion": 0.0003440794982772817
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.3579756031839076
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.5431066141730009
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.29689262076599043
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 5,
+      "nodos_maximos": 31,
+      "funciones": "basicas",
+      "cruce": 0.549939531181882,
+      "mutacion": 0.2553067130776473,
+      "penalizacion": 0.0007736128621740148
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6571590381705568,
+      "mutacion": 0.24061461530428607,
+      "tolerancia": 0.10840325354562205
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.5541718029906444,
+      "mutacion": 0.11493453070464825,
+      "penalizacion": 0.00013942626348573773
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.4204751130686122
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.0010142035243384821
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 8,
+      "activacion": "tanh",
+      "alpha": 0.000733232428518902
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_fija",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {},
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.00023087311231366242
+    },
+    "semilla": 73129
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.1908805266153302
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.3287172588825234
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "tolerancia": 0.06938765504697564
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6848928503372795,
+      "mutacion": 0.11416914863139195,
+      "penalizacion": 0.00033777758425009783
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.7000275204915947
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.5776471955410258,
+      "mutacion": 0.10816532968055095,
+      "penalizacion": 0.0003440794982772817
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.3579756031839076
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.5431066141730009
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.29689262076599043
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 5,
+      "nodos_maximos": 31,
+      "funciones": "basicas",
+      "cruce": 0.549939531181882,
+      "mutacion": 0.2553067130776473,
+      "penalizacion": 0.0007736128621740148
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6571590381705568,
+      "mutacion": 0.24061461530428607,
+      "tolerancia": 0.10840325354562205
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.5541718029906444,
+      "mutacion": 0.11493453070464825,
+      "penalizacion": 0.00013942626348573773
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.4204751130686122
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.0010142035243384821
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 8,
+      "activacion": "tanh",
+      "alpha": 0.000733232428518902
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_130363",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.00023087311231366242
+    },
+    "semilla": 130363
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 1,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 2,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.1908805266153302
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 4,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 5,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 6,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.3287172588825234
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 7,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 8,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 9,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "tolerancia": 0.06938765504697564
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 10,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6848928503372795,
+      "mutacion": 0.11416914863139195,
+      "penalizacion": 0.00033777758425009783
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 11,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 12,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.7000275204915947
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 13,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.5776471955410258,
+      "mutacion": 0.10816532968055095,
+      "penalizacion": 0.0003440794982772817
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 14,
+    "nombre": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.3579756031839076
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 15,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.5431066141730009
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 16,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 17,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 3,
+      "nodos_maximos": 47,
+      "funciones": "basicas",
+      "cruce": 0.6396510301253153,
+      "mutacion": 0.2308556147827636,
+      "penalizacion": 0.0010206715199797152
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 18,
+    "nombre": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "relu",
+      "alpha": 0.29689262076599043
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 19,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 5,
+      "nodos_maximos": 31,
+      "funciones": "basicas",
+      "cruce": 0.549939531181882,
+      "mutacion": 0.2553067130776473,
+      "penalizacion": 0.0007736128621740148
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 20,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.65,
+      "mutacion": 0.25,
+      "tolerancia": 0.05
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 21,
+    "nombre": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 31,
+      "funciones": "ampliadas",
+      "cruce": 0.6571590381705568,
+      "mutacion": 0.24061461530428607,
+      "tolerancia": 0.10840325354562205
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 22,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 4,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.5541718029906444,
+      "mutacion": 0.11493453070464825,
+      "penalizacion": 0.00013942626348573773
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 23,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "tanh",
+      "alpha": 0.4204751130686122
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "configuracion",
+    "pliegue": 24,
+    "nombre": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "profundidad": 2,
+      "nodos_maximos": 47,
+      "funciones": "ampliadas",
+      "cruce": 0.6161687268895109,
+      "mutacion": 0.22805030135687815,
+      "penalizacion": 0.0011598998811835212
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "familia",
+    "pliegue": 1,
+    "nombre": "Red_una_capa",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 16,
+      "activacion": "relu",
+      "alpha": 0.0010142035243384821
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "familia",
+    "pliegue": 2,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 8,
+      "activacion": "tanh",
+      "alpha": 0.000733232428518902
+    },
+    "semilla": 155921
+  },
+  {
+    "procedimiento": "Seleccion_TPE_semilla_155921",
+    "protocolo": "familia",
+    "pliegue": 3,
+    "nombre": "Red_dos_capas",
+    "variante": "compacta",
+    "parametros": {
+      "ancho": 4,
+      "activacion": "tanh",
+      "alpha": 0.00023087311231366242
+    },
+    "semilla": 155921
+  }
+]

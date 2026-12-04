@@ -1,0 +1,254 @@
+{
+  "PG_parsimoniosa": {
+    "modelo": "PG_parsimoniosa",
+    "variante": "A",
+    "parametros": {
+      "cruce": 0.65,
+      "estrategia": "parsimoniosa",
+      "funciones": "ampliadas",
+      "generaciones": 16,
+      "mutacion": 0.25,
+      "nodos_maximos": 31,
+      "penalizacion": 0.002,
+      "poblacion": 96,
+      "profundidad": 4,
+      "semilla": 73129,
+      "tolerancia": 0.05,
+      "torneo": 4
+    },
+    "media_y_N": 126.11846153846153,
+    "escala_y_N": 58.74839838683052,
+    "variables": [
+      "celdas_y",
+      "altura_fibra",
+      "ancho_fibra",
+      "longitud_fibras",
+      "volumen_fibras",
+      "altura_pivote",
+      "numero_pivotes",
+      "volumen_pivotes",
+      "volumen_probeta"
+    ],
+    "medias_X": [
+      5.038461538461538,
+      1.1999999999999997,
+      1.7638461538461538,
+      3216.3249999999994,
+      6353.310384615383,
+      1.2076923076923074,
+      177.3846153846154,
+      170.69961538461536,
+      6400.0599999999995
+    ],
+    "escalas_X": [
+      0.8076923076923077,
+      0.1664100588675687,
+      0.304909531640464,
+      420.57779843055465,
+      56.5564619501046,
+      0.16153846153846152,
+      51.86971617062601,
+      56.55646195010441,
+      157.25733217588595
+    ],
+    "expresion": "ARG6",
+    "nodos": 1,
+    "profundidad": 0,
+    "frente": [
+      {
+        "expresion": "ARG6",
+        "MAE_train_escalado": 0.25274719552105485,
+        "nodos": 1
+      }
+    ]
+  },
+  "PG_pareto": {
+    "modelo": "PG_pareto",
+    "variante": "A",
+    "parametros": {
+      "cruce": 0.65,
+      "estrategia": "pareto",
+      "funciones": "ampliadas",
+      "generaciones": 16,
+      "mutacion": 0.25,
+      "nodos_maximos": 31,
+      "penalizacion": 0.002,
+      "poblacion": 96,
+      "profundidad": 4,
+      "semilla": 73129,
+      "tolerancia": 0.05,
+      "torneo": 4
+    },
+    "media_y_N": 126.11846153846153,
+    "escala_y_N": 58.74839838683052,
+    "variables": [
+      "celdas_y",
+      "altura_fibra",
+      "ancho_fibra",
+      "longitud_fibras",
+      "volumen_fibras",
+      "altura_pivote",
+      "numero_pivotes",
+      "volumen_pivotes",
+      "volumen_probeta"
+    ],
+    "medias_X": [
+      5.038461538461538,
+      1.1999999999999997,
+      1.7638461538461538,
+      3216.3249999999994,
+      6353.310384615383,
+      1.2076923076923074,
+      177.3846153846154,
+      170.69961538461536,
+      6400.0599999999995
+    ],
+    "escalas_X": [
+      0.8076923076923077,
+      0.1664100588675687,
+      0.304909531640464,
+      420.57779843055465,
+      56.5564619501046,
+      0.16153846153846152,
+      51.86971617062601,
+      56.55646195010441,
+      157.25733217588595
+    ],
+    "expresion": "producto(ARG6, cuadrado(cuadrado(division(ARG6, ARG3))))",
+    "nodos": 7,
+    "profundidad": 4,
+    "frente": [
+      {
+        "expresion": "producto(ARG6, cuadrado(cuadrado(division(ARG6, ARG3))))",
+        "MAE_train_escalado": 0.16913392013843195,
+        "nodos": 7
+      },
+      {
+        "expresion": "producto(ARG6, cuadrado(division(ARG6, ARG3)))",
+        "MAE_train_escalado": 0.2069500154756455,
+        "nodos": 6
+      },
+      {
+        "expresion": "producto(ARG6, division(ARG6, ARG3))",
+        "MAE_train_escalado": 0.2313902783886104,
+        "nodos": 5
+      },
+      {
+        "expresion": "ARG6",
+        "MAE_train_escalado": 0.25274719552105485,
+        "nodos": 1
+      }
+    ]
+  },
+  "Red_una_capa": {
+    "modelo": "Red_una_capa",
+    "variante": "A",
+    "parametros": {
+      "activacion": "tanh",
+      "alpha": 0.1,
+      "ancho": 8,
+      "capas": 1,
+      "iteraciones": 1200,
+      "semilla": 73129
+    },
+    "media_y_N": 126.11846153846153,
+    "escala_y_N": 58.74839838683052,
+    "variables": [
+      "celdas_y",
+      "altura_fibra",
+      "ancho_fibra",
+      "longitud_fibras",
+      "volumen_fibras",
+      "altura_pivote",
+      "numero_pivotes",
+      "volumen_pivotes",
+      "volumen_probeta"
+    ],
+    "medias_X": [
+      5.038461538461538,
+      1.1999999999999997,
+      1.7638461538461538,
+      3216.3249999999994,
+      6353.310384615383,
+      1.2076923076923074,
+      177.3846153846154,
+      170.69961538461536,
+      6400.0599999999995
+    ],
+    "escalas_X": [
+      0.8076923076923077,
+      0.1664100588675687,
+      0.304909531640464,
+      420.57779843055465,
+      56.5564619501046,
+      0.16153846153846152,
+      51.86971617062601,
+      56.55646195010441,
+      157.25733217588595
+    ],
+    "capas": [
+      9,
+      8,
+      1
+    ],
+    "parametros_entrenables": 89,
+    "iteraciones": 420,
+    "perdida_train": 0.012134603159859996
+  },
+  "Red_dos_capas": {
+    "modelo": "Red_dos_capas",
+    "variante": "A",
+    "parametros": {
+      "activacion": "tanh",
+      "alpha": 0.1,
+      "ancho": 8,
+      "capas": 2,
+      "iteraciones": 1200,
+      "semilla": 73129
+    },
+    "media_y_N": 126.11846153846153,
+    "escala_y_N": 58.74839838683052,
+    "variables": [
+      "celdas_y",
+      "altura_fibra",
+      "ancho_fibra",
+      "longitud_fibras",
+      "volumen_fibras",
+      "altura_pivote",
+      "numero_pivotes",
+      "volumen_pivotes",
+      "volumen_probeta"
+    ],
+    "medias_X": [
+      5.038461538461538,
+      1.1999999999999997,
+      1.7638461538461538,
+      3216.3249999999994,
+      6353.310384615383,
+      1.2076923076923074,
+      177.3846153846154,
+      170.69961538461536,
+      6400.0599999999995
+    ],
+    "escalas_X": [
+      0.8076923076923077,
+      0.1664100588675687,
+      0.304909531640464,
+      420.57779843055465,
+      56.5564619501046,
+      0.16153846153846152,
+      51.86971617062601,
+      56.55646195010441,
+      157.25733217588595
+    ],
+    "capas": [
+      9,
+      8,
+      4,
+      1
+    ],
+    "parametros_entrenables": 121,
+    "iteraciones": 396,
+    "perdida_train": 0.014343289397410754
+  }
+}
