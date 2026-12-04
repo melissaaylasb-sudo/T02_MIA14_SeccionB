@@ -2,7 +2,7 @@
 
 [Abrir el notebook del avance](notebooks/12_Programacion_Genetica_Redes_Neuronales.ipynb).
 
-[Descargar la matriz de consistencia](docs/semana12/Matriz_consistencia_semana12.docx). Documento de una página con preguntas, objetivos, hipótesis, variables e indicadores, revisado el 4 de diciembre de 2026.
+[Descargar la matriz de consistencia de la tesis](docs/semana12/Matriz_consistencia_tesis.docx). Revisión del 4 de diciembre de 2026 que conserva el objetivo general y los tres contrastes específicos de la tesis: transferencia, selección de cuatro variables e importancia del bloque de arquitectura y volúmenes. Los modelos de semana 12 son parte del desarrollo experimental y no sustituyen esos planteamientos.
 
 Este avance conserva los archivos anteriores y añade un solo notebook con resultados ejecutados, tablas, gráficas e interpretaciones. Las funciones auxiliares están en `src/semana12_*.py` y las evidencias en `reports/semana12/`.
 
