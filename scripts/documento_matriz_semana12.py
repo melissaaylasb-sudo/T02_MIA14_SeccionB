@@ -28,12 +28,16 @@ for borde in d.styles['Title'].element.xpath('./w:pPr/w:pBdr/w:bottom'):borde.se
 d.add_paragraph('Matriz de consistencia','Title')
 d.add_paragraph('Predicción de la carga de primera falla en estructuras pantográficas')
 d.add_paragraph('PG/MLP + TPE: selección interna de programación genética o redes neuronales y representación, seguida de Optuna TPE. XGB: XGBoost inicial. MAE: error absoluto medio [N]. VI: variable independiente; VD: variable dependiente.')
-ancho=[2,2.55,2.05,2.4]
-t=d.add_table(rows=1,cols=4);t.autofit=False
+ancho=[1.8,2.3,1.95,1.25,1.7]
+t=d.add_table(rows=1,cols=5);t.autofit=False
 for col,w in zip(t.columns,ancho):col.width=Inches(w)
-for c,x in zip(t.rows[0].cells,['Nivel y pregunta','Objetivo','Hipótesis de investigación','Variables e indicador']):c.text=x
+for c,x in zip(t.rows[0].cells,['Formulación del problema','Objetivos','Hipótesis','Variables','Indicadores']):c.text=x
 for fila in MATRIZ:
- for c,x in zip(t.add_row().cells,fila):c.text=x
+ problema,objetivo,hipotesis,variables_indicador=fila
+ variables,indicador=variables_indicador.split('\nIndicador: ',1)
+ problema=problema.replace('General.','Problema general.',1).replace('Específico ','Problema específico ',1)
+ indicador='MAE [N]. '+indicador
+ for c,x in zip(t.add_row().cells,[problema,objetivo,hipotesis,variables,indicador]):c.text=x
 for i,fila in enumerate(t.rows):
  pr=fila._tr.get_or_add_trPr();pr.append(OxmlElement('w:cantSplit'))
  if i==0:pr.append(OxmlElement('w:tblHeader'))
