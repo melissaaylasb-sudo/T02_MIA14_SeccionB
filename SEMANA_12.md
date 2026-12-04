@@ -2,7 +2,7 @@
 
 [Abrir el notebook del avance](notebooks/12_Programacion_Genetica_Redes_Neuronales.ipynb).
 
-[Descargar la matriz de consistencia y operacionalización de variables](docs/semana12/Matriz_consistencia_operacionalizacion_semana12.docx). Revisión del 4 de diciembre de 2026, alineada con la guía metodológica recibida y los resultados de este avance; distingue factores del estudio, entradas del modelo y evidencia de las hipótesis.
+[Descargar la matriz de consistencia](docs/semana12/Matriz_consistencia_semana12.docx). Documento de una página con preguntas, objetivos, hipótesis, variables e indicadores, revisado el 4 de diciembre de 2026.
 
 Este avance conserva los archivos anteriores y añade un solo notebook con resultados ejecutados, tablas, gráficas e interpretaciones. Las funciones auxiliares están en `src/semana12_*.py` y las evidencias en `reports/semana12/`.
 
