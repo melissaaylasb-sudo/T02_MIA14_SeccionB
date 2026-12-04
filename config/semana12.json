@@ -1,0 +1,29 @@
+{
+  "fecha": "2026-12-04",
+  "base": "2ca4992997a70a867bbc3b68582fe5c99a32de7e",
+  "modelos": ["PG_parsimoniosa", "PG_pareto", "Red_una_capa", "Red_dos_capas"],
+  "variantes": ["A", "compacta"],
+  "semilla_modelos": 73129,
+  "semilla_busqueda": 104729,
+  "semilla_explicaciones": 73129,
+  "semillas_sensibilidad": [130363, 155921],
+  "ensayos_tpe": 24,
+  "poblacion_pg": 96,
+  "generaciones_pg": 16,
+  "iteraciones_red": 1200,
+  "espacio_pg": {
+    "profundidad": [2, 5], "nodos_maximos": [15, 31, 47],
+    "funciones": ["basicas", "ampliadas"], "cruce": [0.4, 0.8],
+    "mutacion": [0.1, 0.4], "penalizacion": [0.0001, 0.02], "tolerancia": [0.0, 0.15]
+  },
+  "espacio_red": {"ancho": [4, 8, 16], "activacion": ["tanh", "relu"], "alpha": [0.0001, 10.0]},
+  "criterio_adopcion": {
+    "mejora_MAE_N_vs_media_y_vs_xgb_inicial": 1.0,
+    "fraccion_grupos_mejora_min_exclusivo": 0.5,
+    "RMSE_no_empeora_vs_ambas_referencias": true,
+    "MAE_familia_no_empeora_vs_xgb_inicial": true
+  },
+  "seleccion": "Elegir modelo y representacion por MAE interno con configuracion fija; optimizar solo la pareja elegida dentro de cada entrenamiento externo. Mantener el control fijo si TPE no mejora el MAE interno.",
+  "presupuesto": "24 ensayos por estudio, incluyendo el control inicial. Sin pruning, early stopping ni ampliacion posterior por resultados externos. Poblacion y generaciones de PG fijas para limitar coste; no equivalencia de tiempo de computo entre familias.",
+  "sensibilidad": "Cambiar solo la semilla del estimador conservando modelo, representacion y parametros seleccionados. No elegir la semilla ganadora."
+}
