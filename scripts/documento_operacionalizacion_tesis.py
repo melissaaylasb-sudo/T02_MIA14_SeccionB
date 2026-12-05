@@ -62,9 +62,9 @@ tabla('Operacionalización de variables de la tesis',
   'Tipo de conjunto; variables elegidas; frecuencia de selección [%].',
   'Diccionario geométrico; registro de selección interna y de transformaciones por partición.'),
  ('Condición del bloque geométrico\nVI de H3\nNominal',
-  'Estado de la información conjunta de arquitectura y volúmenes utilizada por el método.',
+  'Información conjunta del bloque de arquitectura y volúmenes; su aporte orienta la prioridad de medición y estudio físico.',
   'Niveles: intacto, permutado conjuntamente y retirado con reajuste. Bloque: celdas Y, longitud de fibras, número de pivotes y volúmenes de fibras, pivotes y probeta. Mantener casos y reservas; no atribuir el resultado del bloque a cada componente.',
-  'Condición del bloque; ΔMAE por permutación y por ablación [N].',
+  'ΔMAE por permutación y ablación [N]; prioridad del bloque si ambas diferencias ≥ 1 N.',
   'Código de perturbación y reajuste; predicciones emparejadas; registro de repeticiones.'),
  ('Error predictivo\nVD de HG y H1–H3\nCuantitativa continua; escala de razón',
   'Magnitud de la discrepancia entre la carga estimada y la carga observada para una probeta reservada.',
@@ -80,12 +80,12 @@ tabla('Operacionalización de variables de la tesis',
 
 tabla('Indicadores y reglas de medición',
  ['Indicador','Definición operacional','Unidad','Interpretación','Condición de medición'],[
- ('MAE','MAE = Σ|Fᵢ − F̂ᵢ| / m. m es el total de registros evaluados.','N','Menor valor indica menor error absoluto medio; indicador principal.','Agrupar predicciones reservadas por registro. No sustituir por la media sin ponderar errores de grupos desiguales.'),
+ ('MAE','MAE = Σ|Fᵢ − F̂ᵢ| / m. m es el total de registros evaluados.','N','Menor valor indica menor error. El umbral propuesto de 1 N es una diferencia de MAE, no un límite absoluto de error aceptable.','Agrupar errores por registro. El umbral de 1 N retoma una regla del avance; su extensión a HG, H1 y H3 es una propuesta actual, sin validación mecánica ni confirmación retrospectiva.'),
  ('MSE y RMSE','MSE = Σ(Fᵢ − F̂ᵢ)² / m.\nRMSE = √MSE.','N² y N','Cuantifican el error cuadrático y penalizan más las desviaciones grandes.','Calcular sobre las mismas predicciones que el MAE. Si discrepan con este, informar la discrepancia.'),
  ('R²','R² = 1 − Σ(Fᵢ − F̂ᵢ)² / Σ(Fᵢ − F̄)². F̄ es la media observada del conjunto evaluado.','Sin unidad','Puede ser negativo; no representa un porcentaje de exactitud.','Calcular sobre predicciones reservadas agregadas. Si la carga observada no varía, el indicador no es evaluable.'),
- ('Diferencia y reducción relativa del MAE','Δ = MAE propuesto − MAE referencia.\nReducción = 100 × (MAE referencia − MAE propuesto) / MAE referencia.','N y %','Δ < 0 y reducción > 0 indican mejora descriptiva frente a esa referencia.','HG: mejorar ambas referencias por configuración. H1: hacerlo con el mismo método en ambos protocolos. El porcentaje no se define si MAE referencia = 0.'),
- ('Conservación con cuatro variables','Δ reducido = MAE reducido − MAE completo.','N','H2 plantea Δ reducido ≤ 0 en ambos protocolos. No equivale a una prueba estadística de equivalencia.','Mantener el mismo método dentro de cada par y seleccionar las variables dentro del entrenamiento, sin consultar las reservas externas.'),
- ('Contribución del bloque geométrico','Δ permutación = MAE permutado − MAE original.\nΔ ablación = MAE sin bloque − MAE completo, tras reajustar.','N','H3 plantea que ambas diferencias sean positivas. Conservar también valores nulos o negativos; no implica causalidad.','Permutar el bloque conjuntamente; retirar el mismo bloque en ablación. Fijar repeticiones y semillas antes del contraste. La dispersión entre permutaciones es Monte Carlo.'),
+ ('Diferencia y reducción relativa del MAE','Δ = MAE propuesto − MAE referencia.\nReducción = 100 × (MAE referencia − MAE propuesto) / MAE referencia.','N y %','HG y H1 requieren Δ ≤ −1 N frente a cada referencia. Es un criterio metodológico propuesto; no una prueba de significancia.','HG: cumplir el umbral frente a ambas referencias por configuración. H1: cumplirlo con el mismo método en ambos protocolos. El porcentaje no se define si MAE referencia = 0.'),
+ ('Conservación con cuatro variables','Δ reducido = MAE reducido − MAE completo.','N','H2: Δ reducido ≤ 0 N en ambos protocolos. No equivale a una prueba estadística de equivalencia.','Mantener el mismo método dentro de cada par y seleccionar las variables dentro del entrenamiento, sin consultar las reservas externas.'),
+ ('Contribución del bloque geométrico','Δ permutación = MAE permutado − MAE original.\nΔ ablación = MAE sin bloque − MAE completo, tras reajustar.','N','H3: ambas diferencias ≥ 1 N para priorizar el bloque. Si no se cumple, no se justifica esa prioridad con este criterio. No ordena componentes ni demuestra causalidad.','Por configuración: promediar el ΔMAE entre permutaciones; retirar el mismo bloque y reajustar. Conservar valores nulos o negativos y dispersión Monte Carlo; fijar semillas y repeticiones.'),
  ('Frecuencia de selección','100 × entrenamientos externos en que se selecciona una variable / entrenamientos externos evaluados.','%','Describe recurrencia en la selección; no prueba importancia causal ni estabilidad poblacional.','Calcular por protocolo y por variable, sin escoger retrospectivamente las cuatro más frecuentes usando la evaluación externa.')
  ],[1.45,2.45,.65,2.35,2.8],nueva=True)
 
