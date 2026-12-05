@@ -90,43 +90,9 @@ tabla('Indicadores y reglas de medición',
  ],[1.45,2.45,.65,2.35,2.8],nueva=True)
 
 tabla('Geometría de entrada, respuesta experimental e identificador',
- ['Variable y función','Definición conceptual','Definición operacional e indicador','Escala y unidad','Fuente y correspondencia'],[
- ('Carga de inicio de fractura\nObjetivo supervisado',
-  'Fuerza asociada al primer evento de rotura registrado en el resumen experimental.',
-  'Leer la carga del evento vinculada a la probeta. No imputar cargas ausentes ni confundirla con carga máxima o terminal. Es la referencia Fᵢ para medir el error, no la VD metodológica.',
-  'Continua, razón; N.',
-  'Resumen experimental y tabla curada. Campo original: First_Failure_Load_N. No se dispone aquí de calibración o incertidumbre instrumental verificada.'),
- ('Celdas en Y\nEntrada y agrupación',
-  'Arquitectura celular en la dirección Y.',
-  'Leer el número de celdas declarado. Define la familia reservada; no representa el tamaño exterior de la probeta.',
-  'Discreta, conteo.',
-  'Archivo MATLAB y tabla curada: n_cells_Y.'),
- ('Dimensiones de fibras\nEntradas',
-  'Altura y ancho de sección, y longitud total declarada del conjunto de fibras.',
-  'Leer cada magnitud por separado: altura, base y longitud total. Usar únicamente información disponible antes del ensayo; no reconstruir valores discordantes sin respaldo.',
-  'Continuas, razón; mm.',
-  'Archivo MATLAB y tabla curada: Fiber_height, Fiber_base y Fiber_total_length.'),
- ('Dimensiones de pivotes\nEntradas',
-  'Altura y radio de los conectores entre fibras.',
-  'Leer ambas dimensiones declaradas. El radio constante se conserva en la fuente y se excluye de la matriz efectiva cuando el filtro de entrenamiento detecta varianza nula.',
-  'Continuas, razón; mm.',
-  'Archivo MATLAB y tabla curada: Pivot_height y Pivot_radius.'),
- ('Número de pivotes\nEntrada',
-  'Cantidad de conectores de la estructura.',
-  'Leer el conteo total declarado. Su dependencia con el número de celdas limita la atribución individual de importancia.',
-  'Discreta, conteo.',
-  'Archivo MATLAB y tabla curada: Pivot_total_number.'),
- ('Volúmenes geométricos\nEntradas',
-  'Volúmenes declarados de fibras, pivotes y probeta.',
-  'Conservar cada valor por separado. No sustituir el volumen global por la suma de componentes; documentar discrepancias y redundancias antes de cualquier corrección.',
-  'Continuas, razón; mm³.',
-  'Archivo MATLAB y tabla curada: Fiber_total_volume, Pivot_total_volume y Sample_total_volume.'),
- ('Identificador de caso\nMetadato',
-  'Clave que relaciona geometría y respuesta del mismo registro experimental.',
-  'Enlazar la tabla geométrica, la carga y las predicciones. Excluirlo de las entradas. Excluir también cargas terminales, energías y desplazamientos posteriores al ensayo.',
-  'Nominal; sin unidad.',
-  'Archivo MATLAB y tabla curada: Case_n. Las definiciones se respaldan en el diccionario científico y la trazabilidad documental del proyecto.')
- ],[1.6,1.6,3.0,1.05,2.45],nueva=True)
+ ['Variable y función', 'Definición conceptual', 'Definición operacional e indicador', 'Escala y unidad'],
+ [('Carga de inicio de fractura\nObjetivo supervisado', 'Fuerza asociada al primer evento de rotura registrado en el resumen experimental.', 'Leer la carga del evento vinculada a la probeta. No imputar cargas ausentes ni confundirla con carga máxima o terminal. Es la referencia Fᵢ para medir el error, no la VD metodológica.', 'Continua, razón; N.'), ('Celdas en Y\nEntrada y agrupación', 'Arquitectura celular en la dirección Y.', 'Leer el número de celdas declarado. Define la familia reservada; no representa el tamaño exterior de la probeta.', 'Discreta, conteo.'), ('Dimensiones de fibras\nEntradas', 'Altura y ancho de sección, y longitud total declarada del conjunto de fibras.', 'Leer cada magnitud por separado: altura, base y longitud total. Usar únicamente información disponible antes del ensayo; no reconstruir valores discordantes sin respaldo.', 'Continuas, razón; mm.'), ('Dimensiones de pivotes\nEntradas', 'Altura y radio de los conectores entre fibras.', 'Leer ambas dimensiones declaradas. El radio constante se conserva en la fuente y se excluye de la matriz efectiva cuando el filtro de entrenamiento detecta varianza nula.', 'Continuas, razón; mm.'), ('Número de pivotes\nEntrada', 'Cantidad de conectores de la estructura.', 'Leer el conteo total declarado. Su dependencia con el número de celdas limita la atribución individual de importancia.', 'Discreta, conteo.'), ('Volúmenes geométricos\nEntradas', 'Volúmenes declarados de fibras, pivotes y probeta.', 'Conservar cada valor por separado. No sustituir el volumen global por la suma de componentes; documentar discrepancias y redundancias antes de cualquier corrección.', 'Continuas, razón; mm³.'), ('Identificador de caso\nMetadato', 'Clave que relaciona geometría y respuesta del mismo registro experimental.', 'Enlazar la tabla geométrica, la carga y las predicciones. Excluirlo de las entradas. Excluir también cargas terminales, energías y desplazamientos posteriores al ensayo.', 'Nominal; sin unidad.')],
+ [2.0,2.2,4.0,1.5],nueva=True)
 
 SALIDA.parent.mkdir(parents=True,exist_ok=True)
 d.save(SALIDA)
