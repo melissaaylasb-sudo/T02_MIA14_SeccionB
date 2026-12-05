@@ -4,6 +4,8 @@
 
 [Descargar la matriz de consistencia de la tesis](docs/semana12/Matriz_consistencia_tesis.docx). Reformulación del 4 de diciembre de 2026 con objetivos de resultado y sin anticipar algoritmos. Utiliza «carga de inicio de fractura» para la fuerza del primer evento de rotura registrado. Conserva transferencia, selección interna de cuatro variables y contribución del bloque geométrico; reemplaza la mayoría entre seis modelos por el contraste del método propuesto. Es una revisión del planteamiento, no una validación de esas hipótesis mediante los resultados existentes.
 
+[Descargar la operacionalización de variables](docs/semana12/Operacionalizacion_variables_tesis.docx). Definiciones, escalas, indicadores, fórmulas, condiciones de medición y fuentes, alineados con la matriz de tesis. Distingue las variables del estudio de las entradas geométricas y la respuesta experimental.
+
 Este avance conserva los archivos anteriores y añade un solo notebook con resultados ejecutados, tablas, gráficas e interpretaciones. Las funciones auxiliares están en `src/semana12_*.py` y las evidencias en `reports/semana12/`.
 
 Se evaluaron programación genética parsimoniosa, programación genética con NSGA-II, una red MLP de una capa oculta y otra de dos capas. Cada candidato utiliza geometría original y compacta. Se conservaron las reservas anteriores y se ajustaron las transformaciones únicamente con entrenamiento.
