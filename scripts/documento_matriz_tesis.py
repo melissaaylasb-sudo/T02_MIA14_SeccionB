@@ -3,6 +3,7 @@ from pathlib import Path
 from docx import Document
 from docx.shared import Inches, Pt, RGBColor
 from docx.enum.section import WD_ORIENT
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
@@ -24,11 +25,11 @@ for nombre in ['Normal','Title']:
  rf=estilo.element.get_or_add_rPr().find(qn('w:rFonts'))
  for a in ['asciiTheme','hAnsiTheme','eastAsiaTheme','cstheme']:
   rf.attrib.pop(qn('w:'+a),None)
-d.styles['Title'].font.size=Pt(16)
+d.styles['Title'].font.size=Pt(12)
+d.styles['Title'].font.italic=True
+d.styles['Title'].paragraph_format.space_after=Pt(12)
 for borde in d.styles['Title'].element.xpath('./w:pPr/w:pBdr/w:bottom'):borde.set(qn('w:val'),'nil')
 d.add_paragraph('Matriz de consistencia de la tesis','Title')
-d.add_paragraph('Estimación e interpretación de la carga de inicio de fractura en estructuras pantográficas')
-d.add_paragraph('Carga de inicio de fractura: fuerza del primer evento de rotura registrado [N]. Entradas: geometría previa al ensayo. VI: factor comparado; VD: respuesta de evaluación. El alcance permanece en la campaña estudiada.')
 ancho=[1.9,2.3,2.0,1.5,2.0]
 t=d.add_table(rows=1,cols=5);t.autofit=False
 for col,w in zip(t.columns,ancho):col.width=Inches(w)
@@ -40,24 +41,17 @@ for i,fila in enumerate(t.rows):
  if i==0:pr.append(OxmlElement('w:tblHeader'))
  for c,w in zip(fila.cells,ancho):
   c.width=Inches(w);pr=c._tc.get_or_add_tcPr()
-  sombra=OxmlElement('w:shd');sombra.set(qn('w:fill'),'E4EAF0' if i==0 else ('F7F9FA' if i%2 else 'FFFFFF'));pr.append(sombra)
   bordes=OxmlElement('w:tcBorders');margen=OxmlElement('w:tcMar')
   for lado in ['top','left','bottom','right']:
-   b=OxmlElement('w:'+lado);b.set(qn('w:val'),'single');b.set(qn('w:sz'),'4');b.set(qn('w:color'),'D9D9D9');bordes.append(b)
-   m=OxmlElement('w:'+lado);m.set(qn('w:w'),'65');m.set(qn('w:type'),'dxa');margen.append(m)
+   visible=(i==0 and lado in ('top','bottom')) or (i==len(t.rows)-1 and lado=='bottom')
+   b=OxmlElement('w:'+lado);b.set(qn('w:val'),'single' if visible else 'nil');b.set(qn('w:sz'),'6');b.set(qn('w:color'),'000000');bordes.append(b)
+   m=OxmlElement('w:'+lado);m.set(qn('w:w'),'80');m.set(qn('w:type'),'dxa');margen.append(m)
   pr.append(bordes);pr.append(margen)
   for p in c.paragraphs:
    p.paragraph_format.space_after=Pt(2);p.paragraph_format.line_spacing=1
    p.paragraph_format.keep_with_next=(i==0)
-   for run in p.runs:run.font.name='Times New Roman';run.font.size=Pt(10.5);run.bold=(i==0)
-notas = [
-'Referencias: mediana del entrenamiento y media por nivel de celdas; para un nivel ausente, esta última utiliza la media global del entrenamiento. MAE es el indicador principal.',
-'Bloque: celdas Y, longitud total de fibras, número de pivotes y volúmenes de fibras, pivotes y probeta. El algoritmo y su ajuste se definirán en el desarrollo metodológico; no se anticipan en los objetivos.',
-'Reformulación del 4 de diciembre de 2026: expresa resultados buscados, no logros demostrados. Sustituye el criterio de mayoría entre modelos por el contraste del método propuesto; no constituye una validación retrospectiva ni una prueba causal.'
-]
-for texto in notas:
- p=d.add_paragraph(texto);p.paragraph_format.space_before=Pt(3);p.paragraph_format.space_after=Pt(2)
- for run in p.runs:run.font.size=Pt(9.5)
+   p.alignment=WD_ALIGN_PARAGRAPH.CENTER if i==0 else WD_ALIGN_PARAGRAPH.LEFT
+   for run in p.runs:run.font.name='Times New Roman';run.font.size=Pt(11);run.bold=(i==0)
 SALIDA.parent.mkdir(parents=True,exist_ok=True)
 d.save(SALIDA)
 print(SALIDA)
