@@ -65,6 +65,7 @@ El cambio es reducido para esas entradas y este imputador. No demuestra robustez
 
 - Modelo: XGBoost, 80 árboles, profundidad máxima 2, tasa de aprendizaje 0,05, `min_child_weight=1`, `subsample=colsample_bytree=1`, regularización L1=0 y L2=1; objetivo de error cuadrático.
 - No hubo una nueva búsqueda Optuna: se aisló el cambio de variables. Los modelos se reentrenaron dentro de cada reserva histórica.
+- La sección **2.2** del notebook contiene el código ejecutable principal: bloques retirados, columnas conservadas, creación de XGBoost, `fit` y `predict`. La sección **7.2** desarrolla ocho conclusiones exploratorias y sus implicaciones para la tesis.
 - Semillas: 42 principal; 73129 y 130363 para sensibilidad; 104729 para permutación; 155921 para faltantes. Los resultados entre semillas fueron idénticos con esta receta determinista; eso no prueba estabilidad entre campañas.
 - La media por nivel sigue siendo el control de menor MAE principal. La PG seleccionada al cierre de semana 12 no había sido adoptada; no se la presenta como ganadora.
 - Se reprodujeron las predicciones anteriores del XGBoost y la media por nivel. Se verificaron separación de grupos, imputación solo en entrenamiento, ausencia de entradas retiradas y reconciliación de métricas por segmentos.

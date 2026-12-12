@@ -29,6 +29,17 @@ codigos = [c for c in n.cells if c.cell_type=='code']
 assert [c.execution_count for c in codigos] == list(range(1,len(codigos)+1))
 assert not any(o.output_type=='error' for c in codigos for o in c.outputs)
 assert sum('image/png' in o.get('data',{}) for c in codigos for o in c.outputs)==7
+inicio = next(i for i,c in enumerate(n.cells) if c.cell_type=='markdown' and c.source.startswith('### 2.2'))
+fin = next(i for i,c in enumerate(n.cells) if c.cell_type=='markdown' and c.source.startswith('## 3.'))
+ablacion_visible = '\n'.join(c.source for c in n.cells[inicio:fin] if c.cell_type=='code')
+assert all(t in ablacion_visible for t in ['variables_retiradas', 'columnas_por_variante',
+    'SeleccionarColumnas(columnas)', 'XGBRegressor(**parametros_modelo, random_state=semilla)',
+    'modelo.fit(', 'modelo.predict(', 'estudio.registrar_ajuste('])
+assert 'estudio.entrenar(' not in ablacion_visible
+inicio_c = next(i for i,c in enumerate(n.cells) if c.cell_type=='markdown' and c.source.startswith('### 7.2'))
+conclusiones = '\n'.join(o.get('data',{}).get('text/markdown','')
+    for o in n.cells[inicio_c+1].get('outputs',[]))
+assert len(re.findall(r'^\d+\. \*\*', conclusiones, re.M)) >= 5
 assert len(list(entrega.glob('*.ipynb')))==1
 assert set(p.name for p in entrega.iterdir())=={
     '13_Contribucion_Geometrica_Errores.ipynb','README.md','Matriz_y_operacionalizacion_tesis.docx'}

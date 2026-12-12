@@ -245,12 +245,24 @@ def interpretar_robustez(resumen):
 def conclusiones(estudio):
     m = estudio.tablas['metricas'].set_index(['protocolo', 'variante'])
     h = estudio.tablas['contribucion'].query('contraste_H3').iloc[0]
-    delta = m.loc[('configuracion', 'sin_volumenes')].MAE_N-m.loc[('configuracion', 'completo')].MAE_N
-    dy = m.loc[('familia', 'sin_volumenes')].MAE_N-m.loc[('familia', 'completo')].MAE_N
+    base = m.loc[('configuracion', 'completo')].MAE_N
+    reducido = m.loc[('configuracion', 'sin_volumenes')].MAE_N
+    base_y = m.loc[('familia', 'completo')].MAE_N
+    reducido_y = m.loc[('familia', 'sin_volumenes')].MAE_N
+    media = m.loc[('configuracion', 'media_nivel')].MAE_N
+    arquitectura = estudio.tablas['contribucion'].query(
+        "protocolo == 'configuracion' and bloque == 'arquitectura'").iloc[0]
+    niveles = estudio.tablas['segmentos'].query("variante == 'completo' and segmento == 'celdas_y'")
+    peor_config = niveles.query("protocolo == 'configuracion'").sort_values('MAE_N', ascending=False).iloc[0]
+    peor_familia = niveles.query("protocolo == 'familia'").sort_values('MAE_N', ascending=False).iloc[0]
+    faltantes = estudio.tablas['robustez'].query("protocolo == 'configuracion'").sort_values('tasa').iloc[-1]
     return '\n\n'.join([
-        f'1. **Simplificación:** retirar volúmenes cambia el MAE **{numero(delta)} N** por configuración y **{numero(dy)} N** con Y ausente. Es una mejora parcial de representación, no un nuevo algoritmo.',
-        f'2. **Prioridad física:** retirar el bloque conjunto aumenta el MAE **{numero(h.delta_ablacion_N)} N** y permutarlo **{numero(h.delta_permutacion_N)} N**. El contraste {"respalda exploratoriamente" if h.cumple_umbral else "no respalda"} el criterio propuesto de H3 para el bloque.',
-        '3. **Redundancia:** la permutación describe dependencia del modelo ajustado; la ablación comprueba si un nuevo ajuste puede compensar la información retirada. No usar una sola de ellas para afirmar que una característica es indispensable.',
-        '4. **Decisión:** '+('alguna variante cumple la regla propuesta; necesita confirmación independiente antes de adoptarse.' if estudio.tablas['decisiones'].proponer_sustitucion.any() else 'ninguna variante cumple toda la regla de sustitución. Se conserva la referencia y se documenta la simplificación como candidata.'),
-        '5. **Alcance:** la misma campaña ya fue explorada. Las conclusiones son descriptivas; no prueban causalidad ni generalización a otra campaña. La selección de cuatro variables de H2 no se vuelve a evaluar en este sprint.',
+        f'1. **La exploración identifica una representación más sencilla.** Al retirar volúmenes, el MAE pasa de **{numero(base)} a {numero(reducido)} N** por configuración y de **{numero(base_y)} a {numero(reducido_y)} N** con Y ausente. Esta comparación modifica las entradas y conserva el algoritmo; su aporte es orientar la simplificación geométrica.',
+        f'2. **La mejora parcial no basta para sustituir la referencia.** La media por nivel obtiene **{numero(media)} N** por configuración. '+('Alguna variante cumple la regla propuesta, pero requiere confirmación independiente.' if estudio.tablas['decisiones'].proponer_sustitucion.any() else 'Ninguna variante cumple toda la regla propuesta; retirar volúmenes tampoco alcanza la reducción principal de 1 N. Se conserva el modelo de referencia y la versión simplificada queda como candidata.')+' No se demuestra superioridad general frente a las referencias de la tesis.',
+        f'3. **El bloque conjunto merece prioridad de medición y estudio físico.** Su retirada aumenta el MAE **{numero(h.delta_ablacion_N)} N** y su permutación **{numero(h.delta_permutacion_N)} N**. El contraste {"es compatible exploratoriamente con" if h.cumple_umbral else "no satisface"} el criterio de H3. La prioridad corresponde al bloque; no establece qué modificación física aumentaría la resistencia ni ordena causalmente sus componentes.',
+        f'4. **Importancia y necesidad de una entrada no son equivalentes.** Para arquitectura sola, la ablación cambia el MAE **{numero(arquitectura.delta_ablacion_N)} N**, mientras la permutación lo cambia **{numero(arquitectura.delta_permutacion_N)} N** por configuración. El reajuste puede recuperar información mediante otras variables asociadas. Para la tesis, esto justifica contrastar permutación y ablación antes de declarar una característica indispensable.',
+        f'5. **El análisis por grupos delimita el dominio de uso.** El mayor MAE por nivel aparece en **Y = {int(peor_config.valor)} ({numero(peor_config.MAE_N)} N)** al reservar configuraciones, y en **Y = {int(peor_familia.valor)} ({numero(peor_familia.MAE_N)} N)** al excluir un nivel. El promedio global oculta dificultades distintas; las futuras validaciones deben cubrir las arquitecturas donde se concentra el error.',
+        '6. **La calidad y definición de las entradas siguen condicionando la interpretación.** Se conservaron los valores curados y los casos de mayor error. Las discrepancias entre fuentes y la identificación del evento de inicio de fractura requieren aclaración experimental; un residuo alto no justifica borrar una probeta o cambiar su carga. La prioridad documental es resolver esas definiciones antes de atribuir el error a un fenómeno mecánico.',
+        f'7. **La reproducibilidad observada tiene un alcance concreto.** Las semillas produjeron el mismo MAE con la receta determinista utilizada. Con probabilidad de ausencia de **{numero(faltantes.tasa*100, 0)} %** en las dimensiones seleccionadas, el MAE principal medio fue **{numero(faltantes.MAE_N)} N**. Esto describe esta receta y esta perturbación; no prueba estabilidad entre campañas ni tolerancia a perder el bloque arquitectónico.',
+        '8. **El aporte a la tesis es evidencia exploratoria trazable.** Los resultados permiten priorizar el bloque físico, proponer una simplificación y localizar fallos sin forzar una mejora general. La campaña ya fue explorada: queda pendiente confirmar las decisiones con ensayos independientes compatibles. H2, sobre cuatro variables seleccionadas internamente, no se volvió a evaluar y no se declara satisfecha en este sprint.',
     ])

@@ -19,7 +19,7 @@
     "data/processed/preliminary/model_table.csv": "2d0a17f54bdc6a6361aaa6e25a57cf67775c7d47a5e2adefb408f114defa21f8",
     "reports/feature_engineering/particiones.json": "763f20193cd8c58beeb471bc2024015588068a48a1cc0540c0b10ee25ff61e59",
     "config/semana13.json": "323345c578c6da6145693154ed34dc1cc2158ad0883de045337d383e67cccd25",
-    "src/semana13_estudio.py": "636f3949b70d3c04fb90f620e537eda8360d8938881ded1462d4e3ddc6a5fdd3",
-    "src/semana13_vista.py": "ef87ef64e2b1b0b109f1bb6ffa459aabf8cafc11d50417b301be7d519f19e7ba"
+    "src/semana13_estudio.py": "98d25dddab36ac9a1d8dd2df20f0348be20e96f723e89316d5fa86c4c1194702",
+    "src/semana13_vista.py": "b631509b06f74a8e4089095ad96431c4dcb5516cca7de823bb198ad2fe35457f"
   }
 }

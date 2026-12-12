@@ -28,12 +28,18 @@ md('''## 1. Entradas y punto de comparación
 
 Se reutilizan la curaduría y las particiones anteriores. El objetivo mantiene los valores de la fuente; no se sustituye por carga máxima ni terminal. Las discrepancias entre fuentes siguen pendientes de aclaración.''')
 py('''from pathlib import Path
-import sys, json
+import sys, json, time, warnings
 import numpy as np
 import pandas as pd
+from sklearn.pipeline import Pipeline
+from sklearn.impute import SimpleImputer
+from sklearn.feature_selection import VarianceThreshold
+from threadpoolctl import threadpool_limits
+from xgboost import XGBRegressor
 raiz = next(p for p in [Path.cwd(), *Path.cwd().parents] if (p/'config/semana13.json').exists())
 sys.path.insert(0, str(raiz))
-from src.semana13_estudio import Estudio13, crear_modelo
+from src.semana13_estudio import Estudio13, SeleccionarColumnas
+from src.avance_tesis import ContratoEspanol
 from src import semana13_vista as vista
 get_ipython().run_line_magic('matplotlib', 'inline')
 configuracion = json.loads((raiz/'config/semana13.json').read_text(encoding='utf-8'))''')
@@ -82,8 +88,54 @@ md('''### 2.2 Reservas y variantes
 | Sin ambos bloques | Arquitectura y volúmenes conjuntamente | Contraste principal de H3 |
 
 Las columnas se retiran antes de imputar y filtrar varianza; no se generan derivados que las reintroduzcan. Los grupos de evaluación se mantienen aunque su variable se retire del modelo. La imputación usa medianas de entrenamiento y el radio constante se excluye por varianza nula. No se añaden observaciones ni se alteran cargas.''')
-py('''estudio.entrenar(semillas=[semilla_modelos, *semillas_control])
-estudio.referencias()  # Verifica también las predicciones históricas del modelo completo.
+md('''**Paso 1. Definir qué información se retira.** El modelo completo conserva las entradas. Las otras variantes excluyen las columnas indicadas; se mantienen las mismas reservas.''')
+py('''bloque_arquitectura = ['celdas_y', 'longitud_fibras', 'numero_pivotes']
+bloque_volumenes = ['volumen_fibras', 'volumen_pivotes', 'volumen_probeta']
+variables_retiradas = {
+    'completo': [],
+    'sin_arquitectura': bloque_arquitectura,
+    'sin_volumenes': bloque_volumenes,
+    'sin_bloque': bloque_arquitectura + bloque_volumenes,
+}
+geometria = estudio.X
+carga_observada = estudio.y
+columnas_por_variante = {
+    variante: [columna for columna in geometria.columns if columna not in retiradas]
+    for variante, retiradas in variables_retiradas.items()
+}
+assert columnas_por_variante == estudio.columnas''')
+md('''**Paso 2. Reentrenar y predecir con cada variante.** `SeleccionarColumnas` conserva únicamente las entradas permitidas, antes de imputar. `fit` recibe solo entrenamiento y `predict` recibe la reserva. El XGBoost, sus hiperparámetros y la semilla aparecen explícitamente. El registro auxiliar únicamente guarda y comprueba los resultados.''')
+py('''# Una nueva instancia permite volver a ejecutar esta celda sin duplicar registros.
+estudio = Estudio13(configuracion)
+with threadpool_limits(limits=1):
+    for semilla in [semilla_modelos, *semillas_control]:
+        for protocolo, particiones in estudio.reservas.items():
+            for pliegue, (entrenamiento, reserva) in enumerate(particiones, start=1):
+                assert not set(entrenamiento) & set(reserva)
+                grupos = estudio.grupos[protocolo]
+                assert not set(grupos.iloc[entrenamiento]) & set(grupos.iloc[reserva])
+
+                for variante, columnas in columnas_por_variante.items():
+                    modelo = Pipeline([
+                        ('contrato', ContratoEspanol()),
+                        ('columnas', SeleccionarColumnas(columnas)),  # Ablación real.
+                        ('imputacion', SimpleImputer(strategy='median', keep_empty_features=True)
+                         .set_output(transform='pandas')),
+                        ('varianza', VarianceThreshold()),
+                        ('modelo', XGBRegressor(**parametros_modelo, random_state=semilla)),
+                    ])
+                    inicio = time.perf_counter()
+                    with warnings.catch_warnings(record=True) as avisos:
+                        warnings.simplefilter('always')
+                        modelo.fit(geometria.iloc[entrenamiento], carga_observada.iloc[entrenamiento])
+                    predicciones = modelo.predict(geometria.iloc[reserva])
+
+                    estudio.registrar_ajuste(
+                        modelo, predicciones, protocolo, pliegue, variante, semilla,
+                        entrenamiento, reserva, time.perf_counter()-inicio, avisos)
+estudio.resumir_ajustes()''')
+md('''**Paso 3. Comparar las predicciones reservadas.** Se calcula el error sobre los mismos registros y se verifican las referencias contra el sprint anterior. Las tablas y los gráficos siguientes utilizan las predicciones del bucle anterior.''')
+py('''estudio.referencias()  # Verifica también las predicciones históricas del modelo completo.
 metricas = estudio.tablas['metricas']
 vista.tabla(metricas[['protocolo','variante','MAE_N','RMSE_N','R2','sesgo_N']])''')
 md('''## 3. Resultado del experimento de ablación
@@ -154,21 +206,24 @@ md('''## 7. Resultados y decisión
 ### 7.1 Comparación con la referencia conservada
 
 Una variante simplificada se propone para sustitución solo si reduce al menos 1 N el MAE principal frente al completo y la media por nivel, no empeora RMSE frente a ambas y no aumenta MAE con nivel Y ausente respecto del completo. La regla se fijó antes del cálculo nuevo. El resultado seguirá necesitando confirmación independiente.''')
-py('''vista.tabla(estudio.tablas['decisiones'])
-vista.interpretar(vista.conclusiones(estudio))
+py('''vista.tabla(estudio.tablas['decisiones'])''')
+md('''### 7.2 Conclusiones exploratorias y aportes a la tesis
+
+Las conclusiones integran la comparación de errores, el contraste del bloque físico y las condiciones de uso. Los valores se calculan a partir de las tablas ejecutadas.''')
+py('''vista.interpretar(vista.conclusiones(estudio))
 verificacion = estudio.verificar()''')
-md('''### 7.2 Acciones físicas y metodológicas
+md('''### 7.3 Acciones físicas y metodológicas
 
 1. Priorizar la documentación y medición coherente del bloque conjunto; contrastar experimentalmente arquitectura y volúmenes para separar su información compartida.
 2. Conservar los casos con mayor residuo y solicitar aclaraciones sobre geometría y definición del evento, antes de corregir valores.
 3. Mantener separadas la estimación de configuraciones y la de niveles Y no vistos. No seleccionar un escenario favorable como conclusión general.
 4. Reservar una campaña futura compatible para confirmación independiente. Las perturbaciones y las reservas históricas no sustituyen nuevos ensayos.
 
-### 7.3 Despliegue mínimo previsto para semana 14
+### 7.4 Despliegue mínimo previsto para semana 14
 
 Proponer un módulo de predicción local con entradas geométricas en español y unidades explícitas. Validar positivos, conteos enteros, esquema y valores fuera del dominio documentado; rechazar entradas inválidas. Devolver la carga estimada en N y advertir cuando una geometría queda fuera del alcance estudiado. Congelar modelo y preprocesamiento, probar recarga y registrar versión. La demostración será académica, sin presentarla como certificación de diseño estructural. No hay un servicio desplegado en este sprint.
 
-### 7.4 Evidencia y reproducción
+### 7.5 Evidencia y reproducción
 
 El notebook recalcula el experimento al ejecutar todas sus celdas desde la raíz del repositorio o desde esta carpeta, con Python y las dependencias de [requirements-semana13.txt](../requirements-semana13.txt). La entrega requiere el repositorio completo para acceder a entradas y funciones.
 

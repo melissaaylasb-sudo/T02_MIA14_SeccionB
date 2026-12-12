@@ -1,8 +1,6 @@
 """Ablación y diagnósticos del sprint 13; las evidencias previas son de solo lectura."""
 from pathlib import Path
 import json
-import time
-import warnings
 import numpy as np
 import pandas as pd
 from sklearn.base import BaseEstimator, TransformerMixin
@@ -10,7 +8,6 @@ from sklearn.impute import SimpleImputer
 from sklearn.feature_selection import VarianceThreshold
 from sklearn.pipeline import Pipeline
 from sklearn.utils.validation import check_is_fitted
-from threadpoolctl import threadpool_limits
 from xgboost import XGBRegressor
 from .avance_tesis import cargar_estudio, ContratoEspanol, metricas, guardar_json
 
@@ -81,42 +78,34 @@ class Estudio13:
                 'variante': variante, 'semilla': semilla, 'caso': int(self.X.index[i]),
                 'observado_N': float(self.y.iloc[i]), 'predicho_N': float(valor)})
 
-    def entrenar(self, semillas=None, mostrar_progreso=False):
-        semillas = semillas or [self.config['semilla_principal'], *self.config['semillas_sensibilidad']]
-        with threadpool_limits(limits=1):
-            for semilla in semillas:
-                for protocolo, particiones in self.reservas.items():
-                    for pliegue, (tr, te) in enumerate(particiones, 1):
-                        assert not set(tr) & set(te)
-                        assert not set(self.grupos[protocolo].iloc[tr]) & set(self.grupos[protocolo].iloc[te])
-                        for variante, columnas in self.columnas.items():
-                            inicio = time.perf_counter()
-                            modelo = crear_modelo(columnas, self.config['parametros'], semilla)
-                            with warnings.catch_warnings(record=True) as avisos:
-                                warnings.simplefilter('always')
-                                modelo.fit(self.X.iloc[tr], self.y.iloc[tr])
-                            pred = modelo.predict(self.X.iloc[te])
-                            self.registrar_prediccion(protocolo, pliegue, variante, semilla, te, pred)
-                            usadas = np.asarray(columnas)[modelo.named_steps['varianza'].get_support()].tolist()
-                            np.testing.assert_allclose(modelo.named_steps['imputacion'].statistics_,
-                                                       self.X.iloc[tr][columnas].median())
-                            self.auditoria.append({'protocolo': protocolo, 'pliegue': pliegue,
-                                'variante': variante, 'semilla': semilla,
-                                'entrenamiento': self.X.index[tr].astype(int).tolist(),
-                                'reserva': self.X.index[te].astype(int).tolist(),
-                                'entradas': columnas, 'entradas_efectivas': usadas,
-                                'medianas_entrenamiento': modelo.named_steps['imputacion'].statistics_.tolist()})
-                            self.avisos.extend({'protocolo': protocolo, 'pliegue': pliegue,
-                                'variante': variante, 'mensaje': str(a.message)} for a in avisos)
-                            self.ajustes.append({'protocolo': protocolo, 'pliegue': pliegue,
-                                'variante': variante, 'semilla': semilla,
-                                'MAE_train_N': float(np.mean(abs(modelo.predict(self.X.iloc[tr])-self.y.iloc[tr]))),
-                                'MAE_reserva_N': float(np.mean(abs(pred-self.y.iloc[te]))),
-                                'tiempo_s': time.perf_counter()-inicio})
-                            if semilla == self.config['semilla_principal']:
-                                self.modelos[protocolo, pliegue, variante] = modelo
-                    if mostrar_progreso:
-                        print(f'Ajustes completados: {protocolo}, semilla {semilla}', flush=True)
+    def registrar_ajuste(self, modelo, pred, protocolo, pliegue, variante, semilla,
+                         tr, te, tiempo_s, avisos=()):
+        """Audita y guarda un modelo ya entrenado en el notebook; no ejecuta fit."""
+        columnas = list(modelo.named_steps['columnas'].columnas)
+        assert columnas == self.columnas[variante]
+        assert not set(tr) & set(te)
+        assert not set(self.grupos[protocolo].iloc[tr]) & set(self.grupos[protocolo].iloc[te])
+        self.registrar_prediccion(protocolo, pliegue, variante, semilla, te, pred)
+        usadas = np.asarray(columnas)[modelo.named_steps['varianza'].get_support()].tolist()
+        np.testing.assert_allclose(modelo.named_steps['imputacion'].statistics_,
+                                   self.X.iloc[tr][columnas].median())
+        self.auditoria.append({'protocolo': protocolo, 'pliegue': pliegue,
+            'variante': variante, 'semilla': semilla,
+            'entrenamiento': self.X.index[tr].astype(int).tolist(),
+            'reserva': self.X.index[te].astype(int).tolist(),
+            'entradas': columnas, 'entradas_efectivas': usadas,
+            'medianas_entrenamiento': modelo.named_steps['imputacion'].statistics_.tolist()})
+        self.avisos.extend({'protocolo': protocolo, 'pliegue': pliegue,
+            'variante': variante, 'mensaje': str(a.message)} for a in avisos)
+        self.ajustes.append({'protocolo': protocolo, 'pliegue': pliegue,
+            'variante': variante, 'semilla': semilla,
+            'MAE_train_N': float(np.mean(abs(modelo.predict(self.X.iloc[tr])-self.y.iloc[tr]))),
+            'MAE_reserva_N': float(np.mean(abs(pred-self.y.iloc[te]))), 'tiempo_s': tiempo_s})
+        if semilla == self.config['semilla_principal']:
+            self.modelos[protocolo, pliegue, variante] = modelo
+
+    def resumir_ajustes(self):
+        """Resume predicciones registradas; el entrenamiento está en la sección 2.2."""
         self.predicciones = pd.DataFrame(self.filas)
         self.tablas['metricas_semillas'] = resumir(self.predicciones, ['protocolo', 'variante', 'semilla'])
         self.tablas['ajustes'] = pd.DataFrame(self.ajustes)
