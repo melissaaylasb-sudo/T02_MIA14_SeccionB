@@ -1,0 +1,209 @@
+MAESTRÍA EN INTELIGENCIA ARTIFICIAL – FIIS UNI
+Proyecto de Investigación II – Semana 13–14
+Catálogo de experimentos del último Sprint
+Consolidación y validación experimental de la solución
+El objetivo del último sprint es obtener evidencia adicional sobre la contribución, las condiciones de funcionamiento y las limitaciones de la solución propuesta. El punto de comparación es la mejor configuración estable obtenida hasta el cierre del Sprint anterior, no necesariamente el baseline inicial.
+1. Alcance del sprint
+•	Obligatorio: ejecutar un experimento relevante para los objetivos o hipótesis de la tesis, comparado con la mejor configuración estable del sprint anterior. Interpretar los resultados y actualizar las conclusiones.
+•	Opcional: ejecutar un segundo experimento si el tiempo y los recursos lo permiten.
+•	Documentar los experimentos realizados en un archivo Markdown (.md) del repositorio GitHub, con resultados, gráficos o tablas pertinentes y enlaces al código y evidencia de ejecución.
+•	Plan de despliegue mínimo (para la semana 14)
+Familia	Pregunta que responde
+Ablación	¿Qué aporta un componente de la solución?
+Sensibilidad	¿Cuánto cambia el resultado al modificar un parámetro o condición?
+Robustez	¿Qué ocurre cuando se deterioran las entradas o condiciones de operación?
+Generalización	¿Funciona en datos, entidades o escenarios no usados para el desarrollo?
+Escalabilidad	¿Cómo cambia el desempeño al crecer el tamaño o la complejidad?
+Estabilidad	¿Son consistentes los resultados entre ejecuciones o muestras?
+Eficiencia operativa	¿La mejora justifica el tiempo, costo y recursos adicionales?
+Seleccione únicamente los experimentos pertinentes. El catálogo no es una lista acumulativa de requisitos. Un resultado negativo, debidamente sustentado, también es válido.
+
+ 3. Machine Learning con datos tabulares
+Tipo	Experimento	Qué permite determinar
+Ablación	Eliminar grupos de variables o fuentes de información.	Contribución de cada grupo al desempeño.
+Ablación	Eliminar atributos derivados mediante feature engineering.	Si los atributos nuevos justifican su inclusión.
+Ablación	Con y sin balanceo de clases.	Impacto del tratamiento del desbalance.
+Ablación	Eliminar las variables más importantes según SHAP y reentrenar.	Dependencia de determinadas variables.
+Sensibilidad	Variar el umbral de clasificación.	Compromiso entre falsas alarmas y casos omitidos.
+Robustez	Simular valores faltantes o ruido en variables numéricas.	Tolerancia a información incompleta o errores de medición.
+Generalización	Evaluar en otro periodo, sede o población.	Capacidad de generalizar a condiciones distintas.
+Escalabilidad	Entrenar con 25 %, 50 %, 75 % y 100 % de los datos de entrenamiento.	Beneficio marginal de obtener más datos.
+Estabilidad	Repetir el entrenamiento con diferentes semillas.	Variabilidad de los resultados.
+Métricas posibles: F1, PR-AUC, recall y precisión para clasificación; MAE o RMSE para regresión; latencia y costo cuando sean relevantes.
+4. Clustering y detección de anomalías
+Tipo	Experimento	Qué permite determinar
+Ablación	Con y sin reducción de dimensionalidad; retirar grupos de variables.	Contribución de la representación y las variables.
+Sensibilidad	Variar número de clusters o métrica de distancia.	Dependencia de la segmentación respecto del diseño.
+Estabilidad	Repetir con otras semillas o subconjuntos de datos.	Persistencia de los grupos.
+Robustez	Introducir ruido u observaciones atípicas.	Resistencia a perturbaciones.
+Validación externa	Comparar clusters con categorías conocidas o revisión de expertos.	Utilidad de la segmentación en el dominio.
+Sensibilidad	Variar el umbral de detección de anomalías.	Volumen de alertas, detecciones y falsas alarmas (si hay etiquetas).
+Métricas posibles: Silhouette, Davies-Bouldin, ARI entre particiones de los mismos casos, precisión y recall si hay etiquetas de anomalías.
+
+ 5. Visión computacional
+Tipo	Experimento	Qué permite determinar
+Ablación	Con y sin aumento de datos (data augmentation).	Aporte del aumento de datos.
+Ablación	Pesos preentrenados frente a inicialización aleatoria.	Beneficio del aprendizaje por transferencia.
+Ablación	Eliminar módulo de atención, rama o bloque propuesto.	Contribución arquitectónica.
+Ablación	Con y sin postprocesamiento.	Valor de las operaciones posteriores a inferencia.
+Sensibilidad	Variar la resolución de entrada.	Compromiso entre calidad y costo.
+Robustez	Variar iluminación, contraste, desenfoque, ruido u oclusión.	Resistencia bajo condiciones de captura deficientes.
+Generalización	Evaluar en otra cámara, lugar o fecha.	Dependencia de las condiciones de adquisición.
+Análisis por segmentos	Separar resultados por tamaño de objeto, clase o escena.	Subgrupos donde se concentra el error.
+Escalabilidad	Variar la cantidad de imágenes de entrenamiento.	Necesidad de recolectar más imágenes.
+Eficiencia	Comparar CPU/GPU o versión original/cuantizada.	Viabilidad y costo de inferencia.
+Métricas posibles: F1, mAP para detección, IoU/Dice para segmentación, latencia p50/p95 y memoria.
+6. Series temporales y pronóstico
+Tipo	Experimento	Qué permite determinar
+Ablación	Eliminar variables exógenas, de calendario o estacionales.	Valor de la información adicional.
+Ablación	Eliminar lags o estadísticas de ventanas móviles.	Contribución de la historia.
+Sensibilidad	Variar longitud de entrada y periodo histórico de entrenamiento.	Cantidad y actualidad de historia necesaria.
+Sensibilidad	Evaluar distintos horizontes de pronóstico.	Horizonte en el que la predicción resulta útil.
+Robustez	Simular observaciones recientes faltantes.	Tolerancia a fallos de adquisición.
+Generalización	Evaluar cambios de régimen, otros periodos o entidades.	Transferencia a escenarios diferentes.
+Eficiencia	Comparar frecuencias de reentrenamiento.	Equilibrio entre calidad y costo de actualización.
+Métricas posibles: MAE, RMSE, sMAPE cuando sea apropiado y error por horizonte. Usar evaluación cronológica, sin información futura.
+
+ 7. Generación de datos sintéticos
+Tipo	Experimento	Qué permite determinar
+Ablación	Eliminar un término de la función de pérdida.	Contribución a fidelidad o diversidad de la generación.
+Ablación	Con y sin condicionamiento por clase.	Capacidad de controlar características generadas.
+Sensibilidad	Variar dimensionalidad latente o peso de la regularización.	Efectos sobre representación, fidelidad y diversidad.
+Robustez	Evaluar la generación en clases poco representadas.	Capacidad de representar grupos minoritarios.
+Utilidad	Entrenar un modelo posterior con los datos reales frente a reales más sintéticos.	Si la generación aporta mejoras en una aplicación.
+Sensibilidad	Variar la proporción de datos sintéticos añadidos.	Cuánto material sintético resulta beneficioso.
+Generalización	Entrenar con datos sintéticos y evaluar en datos reales independientes.	Capacidad de representar el dominio real.
+Diversidad	Comparar cobertura de la distribución y diversidad intra-clase.	Riesgo de repetición o pérdida de modos.
+Precaución: Para evaluar utilidad, reservar datos reales independientes antes de entrenar el generador. La similitud visual o estadística no garantiza utilidad en una tarea posterior.
+8. Imputación de datos
+Tipo	Experimento	Qué permite determinar
+Ablación	Eliminar grupos de variables auxiliares.	Información que contribuye a imputar.
+Sensibilidad	Ocultar 5 %, 10 %, 20 % y 40 % de celdas observadas.	Tolerancia a distintas proporciones de ausencia.
+Robustez	Simular MCAR, MAR y escenarios MNAR justificados.	Dependencia respecto al mecanismo de ausencia.
+Robustez	Ocultar simultáneamente secciones de una encuesta.	Comportamiento ante ausencia estructurada.
+Generalización	Evaluar encuestas de otros periodos o poblaciones.	Capacidad de transferencia.
+Utilidad	Comparar distribuciones, correlaciones y estadísticos.	Distorsión de propiedades del conjunto de datos.
+Utilidad	Comparar un modelo posterior entrenado con diferentes imputaciones.	Impacto de la imputación en el uso final.
+Análisis por segmentos	Medir error por variable y tipo de variable.	Campos en los que la imputación resulta menos precisa.
+Métricas posibles: MAE/RMSE en variables numéricas; accuracy/F1 en categóricas, calculados en celdas ocultadas cuyo valor real se conoce.
+
+ 9. Aprendizaje por refuerzo (Reinforcement Learning)
+Tipo	Experimento	Qué permite determinar
+Ablación	Eliminar términos de la función de recompensa.	Contribución de los incentivos al comportamiento aprendido.
+Ablación	Reducir observaciones disponibles al agente.	Información necesaria para decidir.
+Ablación	Eliminar mecanismos auxiliares de aprendizaje.	Aporte de los componentes propuestos.
+Sensibilidad	Variar pesos de la recompensa.	Compromiso entre objetivos en conflicto.
+Sensibilidad	Variar duración máxima de episodios.	Dependencia del horizonte de decisión.
+Robustez	Introducir ruido en las observaciones.	Tolerancia a sensores imperfectos.
+Robustez	Perturbar la dinámica del entorno.	Tolerancia a cambios en el proceso.
+Generalización	Evaluar escenarios y estados iniciales nuevos.	Generalización de la política aprendida.
+Estabilidad	Reentrenar y evaluar con varias semillas.	Variabilidad del aprendizaje.
+Eficiencia	Comparar resultados frente a número de interacciones.	Eficiencia muestral.
+Seguridad	Medir frecuencia y magnitud de violaciones de restricciones.	Viabilidad de operación.
+Métricas posibles: Retorno evaluado bajo la misma definición, éxito por episodio, violaciones, interacciones y tiempo.
+Ejemplo: ablación de términos de la recompensa
+Suponga una recompensa formada por producción menos costo energético y penalización de riesgo. Puede entrenarse nuevamente la política sin uno de los términos y compararla con la política completa.
+Configuración	Producción	Costo energético	Penalización de riesgo
+Completa	Sí	Sí	Sí
+Sin producción	No	Sí	Sí
+Sin costo energético	Sí	No	Sí
+Sin penalización de riesgo	Sí	Sí	No
+Precaución: Entrenar bajo presupuestos comparables y evaluar todas las políticas con las mismas métricas externas (producción, energía y riesgo), no con recompensas cuya definición cambió. Ejecutar perturbaciones de riesgo en simulación.
+
+ 10. Sistemas QA, chatbots, RAG y LLM
+Tipo	Experimento	Qué permite determinar
+Ablación	LLM sin RAG frente al sistema con RAG.	Aporte de la recuperación documental.
+Ablación	Con y sin reranker.	Contribución del reordenamiento.
+Ablación	Recuperación léxica, semántica e híbrida.	Beneficio de combinar recuperadores.
+Ablación	Con y sin reformulación de consultas.	Aporte del procesamiento de preguntas.
+Ablación	Con y sin filtros por metadatos.	Utilidad de restringir la recuperación.
+Ablación	Con y sin ejemplos few-shot en el prompt.	Contribución de los ejemplos.
+Sensibilidad	Variar tamaño y solapamiento de chunks.	Efectos de la segmentación documental.
+Sensibilidad	Variar top-k o longitud máxima del contexto.	Calidad frente a costo del contexto.
+Robustez	Reformular preguntas sin alterar el significado.	Sensibilidad a la redacción.
+Robustez	Añadir documentos irrelevantes o contradictorios.	Resistencia a distractores y conflictos.
+Robustez	Preguntas sin respuesta en el corpus.	Capacidad de abstención.
+Generalización	Evaluar preguntas nuevas; documentos nuevos, si corresponde.	Rendimiento fuera del conjunto de desarrollo.
+Eficiencia	Comparar LLM grande frente a uno pequeño.	Calidad frente a costo y latencia.
+Métricas posibles: Recall@k, MRR/nDCG para recuperación; exactitud y fundamentación de respuestas, tasa de abstención correcta, tokens y latencia.
+Ejemplo: comparación con la configuración estable
+Configuración	Recall@5	Respuestas correctas	Latencia media
+RAG completo (referencia)	0,91	86 %	2,8 s
+Sin reformulación	0,87	82 %	2,2 s
+Sin reranker	0,81	77 %	1,6 s
+LLM sin RAG	No aplica	54 %	0,9 s
+Resultados ficticios. Se mantiene el conjunto de preguntas y el corpus para comparar configuraciones. Mayor recall no garantiza una mejor respuesta final.
+
+ 11. Sistemas agénticos y multiagente
+Tipo	Experimento	Qué permite determinar
+Ablación	Agente único frente a varios agentes especializados.	Aporte de la especialización y coordinación.
+Ablación	Eliminar agente verificador o planificador.	Necesidad de revisión o planificación explícita.
+Ablación	Con y sin memoria persistente.	Contribución de memoria a tareas sucesivas.
+Ablación	Con y sin herramientas externas.	Dependencia de capacidades ajenas al LLM.
+Ablación	Con y sin reflexión o autocorrección.	Aporte de iteraciones de corrección.
+Comparación	Coordinación central frente a descentralizada.	Impacto de la estrategia de coordinación.
+Sensibilidad	Variar máximo de iteraciones o número de agentes.	Beneficio marginal de mayor colaboración.
+Robustez	Simular fallos de agente, API o herramienta.	Capacidad de continuar o recuperarse.
+Robustez	Proporcionar información incompleta o contradictoria.	Gestión de incertidumbre.
+Generalización	Evaluar tareas nuevas de distinta dificultad.	Capacidad de operar fuera de los casos de desarrollo.
+Seguridad	Con y sin validación de acciones, en entorno simulado.	Aporte de controles que previenen acciones incorrectas.
+Eficiencia	Variar presupuestos de tokens o llamadas a herramientas.	Compromiso entre resultado, costo y tiempo.
+Métricas posibles: Tasa de éxito por tarea, frecuencia de acciones incorrectas, pasos/llamadas, tokens, costo, latencia y errores.
+Ejemplo: aporte del verificador
+Configuración	Éxito de tarea	Acciones incorrectas	Tokens/tarea
+Planificador + ejecutor + verificador (referencia)	91 %	4 %	8 100
+Sin verificador	82 %	12 %	5 400
+Agente único	68 %	18 %	3 200
+Resultados ficticios. El agente único es una arquitectura alternativa, no una ablación de un componente aislado. Para atribuir beneficios a la arquitectura, conviene incluir una comparación con presupuesto de inferencia similar.
+
+ 12. Optimización matemática y metaheurísticas
+Tipo	Experimento	Qué permite determinar
+Ablación	Algoritmo genético con y sin búsqueda local.	Contribución de la hibridación.
+Ablación	Con y sin mecanismo de reparación de soluciones.	Aporte del tratamiento de restricciones.
+Ablación	Inicialización aleatoria frente a heurística.	Beneficio del conocimiento previo.
+Ablación	Con y sin mecanismo de reinicios.	Capacidad de escapar de óptimos locales.
+Ablación	Con y sin componente de ML que guía la búsqueda.	Contribución real del modelo de IA.
+Sensibilidad	Variar presupuesto de evaluaciones del objetivo.	Calidad alcanzable con distintos recursos.
+Sensibilidad	Variar pesos de penalización de restricciones.	Compromiso entre objetivo y factibilidad.
+Sensibilidad	Variar parámetros de demanda, costos o recursos.	Dependencia respecto a los supuestos.
+Estabilidad	Repetir con semillas diferentes (p. ej., 10–30 si el costo lo permite).	Variabilidad de las soluciones.
+Escalabilidad	Aumentar variables, restricciones o tamaño de instancias.	Crecimiento de costo y dificultad.
+Generalización	Evaluar diferentes familias de instancias.	Dependencia de su estructura.
+Comparación	Heurística convencional o solver exacto en instancias pequeñas.	Distancia respecto a mejores soluciones conocidas.
+Robustez	Perturbar parámetros y reevaluar la solución.	Estabilidad ante incertidumbre.
+Métricas posibles: Valor objetivo de soluciones factibles, tasa de factibilidad, magnitud de violaciones, número de evaluaciones y tiempo.
+Ejemplo: comparar convergencia a igual presupuesto
+Evaluaciones	GA (base)	GA + búsqueda local	GA + búsqueda local + ML
+100	1 000	1 000	1 000
+500	830	750	710
+2 000	650	570	490
+10 000	560	480	450
+Valores ficticios de mejor objetivo factible encontrado (minimización). A igual número de evaluaciones, comparar también el tiempo de cómputo.
+Para optimización multiobjetivo, considerar hipervolumen (con referencia fija), diversidad, distancia a un frente de referencia si existe, tiempo y factibilidad.
+
+ 13. Experimentos transversales
+Experimento	Qué permite determinar
+Curva de calidad frente a costo computacional	Si la complejidad adicional de la solución se justifica.
+Ejecución en hardware de menores prestaciones	Requisitos de infraestructura.
+Reproducción en otro equipo o entorno limpio	Independencia de la máquina del tesista.
+Entradas incompletas o inválidas	Comportamiento ante fallos de entrada.
+Escenarios de dificultad creciente	Límites de operación de la solución.
+Comparación con procedimiento vigente	Mejora práctica frente a la forma actual de trabajo.
+Análisis de casos exitosos y fallidos	Condiciones de uso y limitaciones.
+14. Selección sugerida
+Tipo de tesis	Experimento recomendado (obligatorio: elegir uno)	Alternativa para un segundo experimento opcional
+ML tabular	Ablación por grupos de variables.	Robustez ante datos faltantes.
+Clustering	Ablación de variables.	Estabilidad con remuestreo.
+Visión computacional	Ablación de componentes o augmentation.	Deterioro controlado de imágenes.
+Series temporales	Ablación de variables exógenas.	Error por horizonte o periodo.
+Datos sintéticos	Ablación de componentes.	Utilidad en una tarea posterior.
+Imputación	Variación del porcentaje de ausencia.	Preservación de distribuciones.
+RL	Ablación de la recompensa.	Escenarios nuevos.
+RAG y chatbot	Ablación del pipeline.	Preguntas difíciles o sin respuesta.
+Sistemas agénticos	Ablación arquitectónica.	Costo o recuperación ante fallos.
+Optimización	Ablación de componentes.	Escalabilidad o convergencia.
+15. Reglas para comparar resultados
+•	Ablación: modificar o retirar un componente, mantener comparables las demás condiciones y reentrenar si corresponde.
+•	Robustez: congelar la solución y modificar controladamente las condiciones de evaluación. Una perturbación sintética no equivale a validación externa.
+•	Mantener los mismos casos de evaluación, métricas y protocolos entre variantes. Seleccionar configuraciones con validación, no utilizando repetidamente el test final.
+•	Registrar semillas y presupuesto cuando corresponda. Interpretar tanto resultados favorables como desfavorables.

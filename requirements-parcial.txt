@@ -1,3 +1,0 @@
-# Árboles de la entrega parcial. Versiones compatibles con la ejecución local.
--r requirements-modelos-ajustados.txt
-xgboost==3.0.2
