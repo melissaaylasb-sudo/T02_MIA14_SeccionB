@@ -34,6 +34,6 @@ No hay nuevo tuning: en semana 12 la búsqueda cambió a la vez receta y, entre 
 
 ## Entrega
 
-Un único notebook nuevo ejecutado en `entrega_semana13`, con diccionario en español, configuración visible, tablas, gráficos con valores y textos interpretativos bajo cada gráfico. Funciones auxiliares en `entrega_semana13/soporte/src/semana13_*.py`; configuración y evidencia separadas. El informe `entrega_semana13/EXPERIMENTOS.md` responde al catálogo; el README contiene solo accesos. La matriz y operacionalización se conservan en un Word; el catálogo se enlaza como referencia. El plan de despliegue mínimo se documenta para semana 14, sin declarar un servicio ya validado.
+Un único notebook nuevo ejecutado en `entrega_semana13`, con diccionario en español, configuración visible, tablas, gráficos con valores y textos interpretativos bajo cada gráfico. Funciones auxiliares en `entrega_semana13/soporte/src/semana13_*.py`; configuración y evidencia separadas. El informe `entrega_semana13/soporte/documentos/EXPERIMENTOS.md` responde al catálogo; el README contiene solo accesos. La matriz y operacionalización se conservan en un Word; el catálogo se enlaza como referencia. El plan de despliegue mínimo se documenta para semana 14, sin declarar un servicio ya validado.
 
 Nota editorial del 11 de diciembre de 2026: las rutas se adaptaron a una carpeta autónoma de entrega; las reglas, particiones y parámetros del diseño no cambiaron.

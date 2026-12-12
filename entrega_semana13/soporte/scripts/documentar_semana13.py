@@ -1,10 +1,13 @@
 """Publica el resumen académico desde métricas ejecutadas, sin inventar mejoras."""
 from pathlib import Path
+import re
 import pandas as pd
 
 RAIZ = Path(__file__).resolve().parents[1]
 r = RAIZ/'reports/semana13'
 entrega = RAIZ.parent
+documentos = RAIZ/'documentos'
+documentos.mkdir(exist_ok=True)
 m = pd.read_csv(r/'metricas.csv').set_index(['protocolo', 'variante'])
 h = pd.read_csv(r/'contribucion.csv').query('contraste_H3').iloc[0]
 b = pd.read_csv(r/'robustez.csv').query('tasa == 0.2').set_index('protocolo')
@@ -243,14 +246,23 @@ Estas comprobaciones validan la implementación, no la interpretación física d
 
 El despliegue queda planificado; este sprint entrega los experimentos y su evidencia.
 '''
-(entrega/'EXPERIMENTOS.md').write_text(texto, encoding='utf-8')
+# La plantilla usa rutas desde entrega; el informe vive en soporte/documentos.
+def enlace_documento(coincidencia):
+    destino = coincidencia.group(1)
+    if destino.startswith('soporte/'):
+        destino = '../' + destino[len('soporte/'):]
+    elif destino.startswith('13_Contribucion_Geometrica_Errores.ipynb'):
+        destino = '../../' + destino
+    return '](' + destino + ')'
+texto = re.sub(r'\]\(([^)]+)\)', enlace_documento, texto)
+(documentos/'EXPERIMENTOS.md').write_text(texto, encoding='utf-8')
 (entrega/'README.md').write_text("""# Semana 13 · Geometría y análisis de errores
 
 ## [Abrir el notebook ejecutado](13_Contribucion_Geometrica_Errores.ipynb)
 
-[Informe de experimentos y evidencia](EXPERIMENTOS.md) · [Matriz y operacionalización](Matriz_y_operacionalizacion_tesis.docx)
+[Documentación y soporte](soporte/)
 
 El notebook contiene código, tablas, gráficos e interpretaciones. El sustento y la documentación experimental están en el informe; las funciones y entradas, en `soporte/`.
 """, encoding='utf-8')
-assert (entrega/'Matriz_y_operacionalizacion_tesis.docx').exists()
+assert (documentos/'Matriz_y_operacionalizacion_tesis.docx').exists()
 print('README breve e informe independiente generados desde las métricas ejecutadas.')

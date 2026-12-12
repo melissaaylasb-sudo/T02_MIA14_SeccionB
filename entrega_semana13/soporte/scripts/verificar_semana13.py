@@ -15,6 +15,7 @@ sys.path.insert(0, str(raiz))
 from src.semana13_datos import metricas
 r = raiz/'reports/semana13'
 entrega = raiz.parent
+documentos = raiz/'documentos'
 pred = pd.read_csv(r/'predicciones.csv')
 resumen = pd.read_csv(r/'metricas.csv').set_index(['protocolo','variante'])
 for clave, g in pred.query('semilla == 42').groupby(['protocolo','variante']):
@@ -41,9 +42,8 @@ conclusiones = '\n'.join(o.get('data',{}).get('text/markdown','')
     for o in n.cells[inicio_c+1].get('outputs',[]))
 assert len(re.findall(r'^\d+\. \*\*', conclusiones, re.M)) >= 5
 assert len(list(entrega.glob('*.ipynb')))==1
-assert {p.name for p in entrega.iterdir() if not p.name.startswith('.')} == {
-    '13_Contribucion_Geometrica_Errores.ipynb','README.md',
-    'Matriz_y_operacionalizacion_tesis.docx','EXPERIMENTOS.md','soporte'}
+assert {p.name for p in entrega.iterdir() if p.name != '.ipynb_checkpoints'} == {
+    '13_Contribucion_Geometrica_Errores.ipynb','README.md','soporte'}
 assert len((entrega/'README.md').read_text(encoding='utf-8').splitlines()) <= 10
 base = '92308c431f2915eef829a72a26685909eb9bc0f9'
 repo = entrega.parent
@@ -53,7 +53,7 @@ base_disponible = subprocess.run(['git','cat-file','-e',base+'^{commit}'],cwd=re
 if base_disponible:
     from io import BytesIO
     anterior = subprocess.check_output(['git','show',base+':entrega_semana13/Matriz_y_operacionalizacion_tesis.docx'],cwd=repo)
-    assert (entrega/'Matriz_y_operacionalizacion_tesis.docx').read_bytes() == anterior
+    assert (documentos/'Matriz_y_operacionalizacion_tesis.docx').read_bytes() == anterior
     for ruta in sorted(r.glob('*.csv')):
         antes = pd.read_csv(BytesIO(subprocess.check_output(['git','show',base+':reports/semana13/'+ruta.name],cwd=repo)))
         ahora = pd.read_csv(ruta)
@@ -63,7 +63,7 @@ if base_disponible:
 
 # Validar enlaces relativos a los artefactos, sin depender del renderizador de GitHub.
 for origen, texto in [(entrega/'README.md',(entrega/'README.md').read_text(encoding='utf-8')),
-                      (entrega/'EXPERIMENTOS.md',(entrega/'EXPERIMENTOS.md').read_text(encoding='utf-8')),
+                      (documentos/'EXPERIMENTOS.md',(documentos/'EXPERIMENTOS.md').read_text(encoding='utf-8')),
                       (archivo,'\n'.join(c.source for c in n.cells if c.cell_type=='markdown'))]:
     for destino in re.findall(r'\]\(([^)]+)\)',texto):
         if not destino.startswith(('https:', 'http:', '#')):

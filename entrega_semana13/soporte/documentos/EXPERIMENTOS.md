@@ -1,12 +1,12 @@
 # Semana 13 · Informe de experimentos
 
-[**Abrir el notebook ejecutado**](13_Contribucion_Geometrica_Errores.ipynb) · [**Matriz y operacionalización**](Matriz_y_operacionalizacion_tesis.docx)
+[**Abrir el notebook ejecutado**](../../13_Contribucion_Geometrica_Errores.ipynb) · [**Matriz y operacionalización**](Matriz_y_operacionalizacion_tesis.docx)
 
 ## 1. Alcance y selección de experimentos
 
 La carga de inicio de fractura es la fuerza del primer evento de rotura registrado en la fuente, en N. Las entradas son geometría previa al ensayo. No se incorpora daño posterior ni se sustituye la respuesta por carga máxima o terminal. Se conservan los valores curados; las discrepancias entre fuentes siguen pendientes de aclaración.
 
-El [catálogo entregado](soporte/docs/semana13/Catalogo_Experimentos_Sprint4_PI2.txt) solicita un experimento relevante, comparación con la configuración estable anterior, interpretación y evidencia en un archivo Markdown. Para ML tabular recomienda ablación por grupos y propone robustez ante faltantes como segundo experimento. Se documentan ambos y los diagnósticos complementarios ejecutados. Ampliar este informe no significa haber realizado nuevos experimentos.
+El [catálogo entregado](../docs/semana13/Catalogo_Experimentos_Sprint4_PI2.txt) solicita un experimento relevante, comparación con la configuración estable anterior, interpretación y evidencia en un archivo Markdown. Para ML tabular recomienda ablación por grupos y propone robustez ante faltantes como segundo experimento. Se documentan ambos y los diagnósticos complementarios ejecutados. Ampliar este informe no significa haber realizado nuevos experimentos.
 
 | Prueba | Pregunta | Intervención | Evidencia en el notebook |
 |---|---|---|---|
@@ -16,13 +16,13 @@ El [catálogo entregado](soporte/docs/semana13/Catalogo_Experimentos_Sprint4_PI2
 | D3. Semillas | ¿Cambia el resultado al cambiar la semilla del estimador? | Repetir con receta y reservas fijas | §5 |
 | E2. Robustez, opcional ejecutado | ¿Cómo afecta la ausencia de dimensiones de entrada? | Ocultar entradas con el modelo congelado | §6 |
 
-La campaña ya se había explorado. Las reservas separan entrenamiento y evaluación en cada ajuste, pero no constituyen una campaña independiente ni un test final nunca consultado. La documentación se amplía después de la ejecución; se conserva el [protocolo original](soporte/docs/semana13/protocolo.md), sin presentar esta redacción como una nueva preinscripción.
+La campaña ya se había explorado. Las reservas separan entrenamiento y evaluación en cada ajuste, pero no constituyen una campaña independiente ni un test final nunca consultado. La documentación se amplía después de la ejecución; se conserva el [protocolo original](../docs/semana13/protocolo.md), sin presentar esta redacción como una nueva preinscripción.
 
 ## 2. Referencia y condiciones comunes
 
 ### 2.1 Referencia conservada
 
-XGBoost con geometría original es la referencia aprendida que no fue reemplazada al cierre del sprint anterior. Los candidatos de semana 12 no cumplieron la regla de adopción; sus [métricas](soporte/reports/semana12/metricas.csv) y [predicciones](soporte/reports/semana12/predicciones.csv) permiten comprobar la continuidad.
+XGBoost con geometría original es la referencia aprendida que no fue reemplazada al cierre del sprint anterior. Los candidatos de semana 12 no cumplieron la regla de adopción; sus [métricas](../reports/semana12/metricas.csv) y [predicciones](../reports/semana12/predicciones.csv) permiten comprobar la continuidad.
 
 **La media por nivel conserva menor MAE principal que XGBoost.** Se incluye como control exigente, junto con la mediana del entrenamiento. XGBoost permite estudiar cómo utiliza un predictor multivariable la geometría; elegirlo para la ablación no lo convierte en el mejor predictor de todas las comparaciones. Para un nivel Y ausente, la media por nivel utiliza la media global del entrenamiento.
 
@@ -34,7 +34,7 @@ XGBoost con geometría original es la referencia aprendida que no fue reemplazad
 4. **Entrenamiento separado:** retirar columnas antes de imputar. Las medianas y el filtro de varianza se aprenden solo en entrenamiento. El objetivo no se imputa. Los grupos de evaluación se conservan aunque su variable se retire de las entradas.
 5. **Métricas:** MAE es la media del error absoluto en N; RMSE penaliza más los errores grandes; R² compara con la variabilidad observada y puede ser negativo; sesgo es predicción menos observación. Se agregan errores por registro, sin dar igual peso a reservas de distinto soporte.
 
-Aprender el preprocesamiento exclusivamente en entrenamiento evita que información reservada intervenga en el ajuste, como explica la [guía de prevención de fuga de scikit-learn](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage). Se comprueba en los [controles de implementación](soporte/tests/test_semana13.py).
+Aprender el preprocesamiento exclusivamente en entrenamiento evita que información reservada intervenga en el ajuste, como explica la [guía de prevención de fuga de scikit-learn](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage). Se comprueba en los [controles de implementación](../tests/test_semana13.py).
 
 ## 3. Resultados de E1: ablación
 
@@ -51,9 +51,9 @@ Retirar solo los volúmenes redujo el MAE **0,42 N** por configuración y **3,82
 | XGBoost sin volúmenes | 11,09 | 54,61 |
 | XGBoost sin ambos bloques | 43,48 | 86,15 |
 
-![Error de las ablaciones](soporte/reports/semana13/figuras/comparacion_ablaciones.png)
+![Error de las ablaciones](../reports/semana13/figuras/comparacion_ablaciones.png)
 
-Fuente: [métricas](soporte/reports/semana13/metricas.csv), calculadas desde las [predicciones reservadas](soporte/reports/semana13/predicciones.csv).
+Fuente: [métricas](../reports/semana13/metricas.csv), calculadas desde las [predicciones reservadas](../reports/semana13/predicciones.csv).
 
 Métricas complementarias para la referencia, la simplificación y el control:
 
@@ -81,7 +81,7 @@ La ablación no presupone que retirar información empeore siempre el resultado.
 | Sin volúmenes | Volúmenes de fibras, pivotes y probeta | Diagnóstico de simplificación |
 | Sin ambos bloques | Arquitectura y volúmenes conjuntamente | Contraste principal de H3 |
 
-El código visible en §2.2 define columnas permitidas, construye el `Pipeline`, llama a `fit` solo con entrenamiento y a `predict` con la reserva. `registrar_ajuste` únicamente audita y guarda el resultado. El [módulo auxiliar](soporte/src/semana13_estudio.py) no sustituye ese bucle visible.
+El código visible en §2.2 define columnas permitidas, construye el `Pipeline`, llama a `fit` solo con entrenamiento y a `predict` con la reserva. `registrar_ajuste` únicamente audita y guarda el resultado. El [módulo auxiliar](../src/semana13_estudio.py) no sustituye ese bucle visible.
 
 ### 3.3 D1: permutación y contraste del bloque
 
@@ -91,7 +91,7 @@ Se retiró el bloque conjunto de arquitectura y volúmenes y se volvió a entren
 2. Retirar arquitectura sola no cambió las predicciones por configuración, aunque permutarla sí perjudicó al modelo ajustado. La diferencia muestra información predictiva recuperable desde otras entradas; no permite declarar cada variable indispensable ni causal.
 3. La prioridad práctica es medir y documentar coherentemente el bloque y plantear contrastes físicos que separen arquitectura y volúmenes. La importancia individual no sustituye esos contrastes.
 
-![Contraste de contribución](soporte/reports/semana13/figuras/contribucion_bloques.png)
+![Contraste de contribución](../reports/semana13/figuras/contribucion_bloques.png)
 
 Positivo significa aumento de error. La regla de 1 N es una propuesta metodológica, no una tolerancia mecánica validada. Permutación y ablación responden preguntas distintas.
 
@@ -105,19 +105,19 @@ Arquitectura sola tuvo una ablación de **0,00 N** por configuración, frente a 
 
 Los bloques permutados pueden formar combinaciones no ensayadas con las variables restantes. P05–P95 describe dispersión de las permutaciones, no incertidumbre poblacional. La importancia individual del notebook §3.3 no es un efecto causal y no se reutiliza SHAP de otros modelos.
 
-Evidencia: [resumen de permutaciones](soporte/reports/semana13/permutacion.csv), [repeticiones](soporte/reports/semana13/permutacion_repeticiones.csv), [contribución por bloque](soporte/reports/semana13/contribucion.csv) y [ranking individual](soporte/reports/semana13/figuras/importancia_variables.png).
+Evidencia: [resumen de permutaciones](../reports/semana13/permutacion.csv), [repeticiones](../reports/semana13/permutacion_repeticiones.csv), [contribución por bloque](../reports/semana13/contribucion.csv) y [ranking individual](../reports/semana13/figuras/importancia_variables.png).
 
 ## 4. D2: análisis de errores y slicing
 
 Se analizaron grupos definidos por nivel Y, altura de fibra y altura de pivote, con MAE, RMSE y sesgo. Al excluir Y = 6, el modelo completo presenta MAE **108,91 N** y subestimación sistemática. Al reservar configuraciones, el mayor MAE por nivel aparece en Y = 4 (**16,30 N**). Los segmentos se usan para localizar fallos; no se eliminan casos ni se buscan cortes favorables.
 
-![Errores por segmentos](soporte/reports/semana13/figuras/errores_segmentos.png)
+![Errores por segmentos](../reports/semana13/figuras/errores_segmentos.png)
 
 Cada celda contiene MAE en N. Los cortes físicos pueden compartir registros y están asociados entre sí; no representan efectos aislados de una dimensión.
 
-Los cortes se fijaron antes del cálculo y se usan sus valores físicos observados. Los grupos pueden solaparse entre dimensiones y no representan efectos independientes. Se verifica que su MAE ponderado reconstruya el MAE global. La [tabla completa](soporte/reports/semana13/segmentos.csv) conserva RMSE, sesgo y soporte técnico.
+Los cortes se fijaron antes del cálculo y se usan sus valores físicos observados. Los grupos pueden solaparse entre dimensiones y no representan efectos independientes. Se verifica que su MAE ponderado reconstruya el MAE global. La [tabla completa](../reports/semana13/segmentos.csv) conserva RMSE, sesgo y soporte técnico.
 
-En el [diagnóstico de residuos](soporte/reports/semana13/figuras/diagnostico_errores.png), un residuo negativo significa que se predijo menos carga que la observada. Los [casos de mayor error](soporte/reports/semana13/casos_error.csv) se conservan: un residuo grande no acredita una medición errónea. La acción es comprobar trazabilidad geométrica y definición del evento con los investigadores, antes de corregir datos.
+En el [diagnóstico de residuos](../reports/semana13/figuras/diagnostico_errores.png), un residuo negativo significa que se predijo menos carga que la observada. Los [casos de mayor error](../reports/semana13/casos_error.csv) se conservan: un residuo grande no acredita una medición errónea. La acción es comprobar trazabilidad geométrica y definición del evento con los investigadores, antes de corregir datos.
 
 ## 5. D3: sensibilidad a las semillas
 
@@ -125,7 +125,7 @@ Se repitió el ajuste de cada variante con 42, 73129 y 130363, conservando las m
 
 Con muestreo completo de filas y columnas, esta receta produjo predicciones idénticas. Esto evidencia reproducibilidad condicionada a esta implementación y estas reservas; no demuestra estabilidad frente a otras realizaciones físicas o campañas. La dispersión entre semillas no sirve aquí como incertidumbre de la carga estimada.
 
-Evidencia: [métricas por semilla](soporte/reports/semana13/metricas_semillas.csv), [gráfico](soporte/reports/semana13/figuras/sensibilidad_semillas.png), notebook §2.2 y §5.
+Evidencia: [métricas por semilla](../reports/semana13/metricas_semillas.csv), [gráfico](../reports/semana13/figuras/sensibilidad_semillas.png), notebook §2.2 y §5.
 
 ## 6. E2: robustez ante faltantes
 
@@ -146,11 +146,11 @@ MCAR significa que la ocultación simulada no depende del valor geométrico ni d
 | Nivel Y ausente            | 10%                | 58,39           | -0,04        | 58,13     | 58,53     |
 | Nivel Y ausente            | 20%                | 58,33           | -0,10        | 58,09     | 58,53     |
 
-![Robustez ante faltantes](soporte/reports/semana13/figuras/robustez_faltantes.png)
+![Robustez ante faltantes](../reports/semana13/figuras/robustez_faltantes.png)
 
 La curva muestra MAE medio y la banda P05–P95 entre perturbaciones. No es un intervalo de confianza sobre otra campaña. Con 20 %, el cambio medio fue **+0,11 N** por configuración y **−0,10 N** con Y ausente. No se simuló ausencia de arquitectura o volúmenes, mecanismos MAR/MNAR ni tolerancias físicas de ruido; esos experimentos no están realizados.
 
-Evidencia: [resumen de robustez](soporte/reports/semana13/robustez.csv), [repeticiones y ausencia realizada](soporte/reports/semana13/faltantes_repeticiones.csv), `Estudio13.robustez` en el [código auxiliar](soporte/src/semana13_estudio.py).
+Evidencia: [resumen de robustez](../reports/semana13/robustez.csv), [repeticiones y ausencia realizada](../reports/semana13/faltantes_repeticiones.csv), `Estudio13.robustez` en el [código auxiliar](../src/semana13_estudio.py).
 
 ## 7. Receta, semillas y trazabilidad
 
@@ -162,7 +162,7 @@ Evidencia: [resumen de robustez](soporte/reports/semana13/robustez.csv), [repeti
 - Se reprodujeron las predicciones anteriores del XGBoost y la media por nivel. Se verificaron separación de grupos, imputación solo en entrenamiento, ausencia de entradas retiradas y reconciliación de métricas por segmentos.
 - La campaña ya fue explorada: no se afirma confirmación independiente. H2, relativa a cuatro variables seleccionadas internamente, no se volvió a contrastar aquí.
 
-[Catálogo del profesor](soporte/docs/semana13/Catalogo_Experimentos_Sprint4_PI2.docx) · [Protocolo](soporte/docs/semana13/protocolo.md) · [Configuración](soporte/config/semana13.json) · [Código científico](soporte/src/semana13_estudio.py) · [Presentación](soporte/src/semana13_vista.py) · [Tablas y figuras](soporte/reports/semana13) · [Verificación](soporte/reports/semana13/verificacion.json)
+[Catálogo del profesor](../docs/semana13/Catalogo_Experimentos_Sprint4_PI2.docx) · [Protocolo](../docs/semana13/protocolo.md) · [Configuración](../config/semana13.json) · [Código científico](../src/semana13_estudio.py) · [Presentación](../src/semana13_vista.py) · [Tablas y figuras](../reports/semana13) · [Verificación](../reports/semana13/verificacion.json)
 
 Los árboles sucesivos de XGBoost ajustan una función no lineal. La profundidad limita cada árbol; la tasa de aprendizaje regula su contribución; L1/L2 penalizan los pesos, según la [documentación oficial](https://xgboost.readthedocs.io/en/stable/parameter.html). Aquí se conserva la receta previa para aislar el efecto de las entradas. Una búsqueda nueva respondería cuánto puede recuperar una receta readaptada, experimento no realizado en este sprint.
 
@@ -188,7 +188,7 @@ Los árboles sucesivos de XGBoost ajustan una función no lineal. La profundidad
 
 El catálogo es una selección de opciones, no una lista acumulativa. Balanceo de clases y umbrales de clasificación no corresponden a esta regresión. No se atribuyen resultados de nuevos algoritmos, nuevas búsquedas Optuna, curvas de aprendizaje, validación en otra campaña o comparaciones de hardware. Los tiempos registrados son trazabilidad, no un benchmark de eficiencia.
 
-La regla de sustitución requiere reducir al menos 1 N el MAE por configuración frente al completo y la media por nivel, no empeorar RMSE frente a ambos y no aumentar MAE por familia frente al completo. Las [decisiones calculadas](soporte/reports/semana13/decisiones.csv) no proponen sustitución. El umbral es metodológico propuesto; no una tolerancia mecánica validada ni una prueba de significancia.
+La regla de sustitución requiere reducir al menos 1 N el MAE por configuración frente al completo y la media por nivel, no empeorar RMSE frente a ambos y no aumentar MAE por familia frente al completo. Las [decisiones calculadas](../reports/semana13/decisiones.csv) no proponen sustitución. El umbral es metodológico propuesto; no una tolerancia mecánica validada ni una prueba de significancia.
 
 La acción siguiente es aclarar discrepancias geométricas con los investigadores y contrastar la versión sin volúmenes en evidencia independiente. Para H3, se necesitan variaciones físicamente realizables que distingan arquitectura y volúmenes; no se interpreta el ranking como una instrucción causal de diseño.
 
@@ -210,11 +210,11 @@ Los resultados anteriores permanecen en el [historial previo a la limpieza](http
 
 | Comprobación | Evidencia |
 |---|---|
-| Referencia idéntica a la anterior | [Reproducción](soporte/reports/semana13/reproduccion.csv) |
-| Entrenamientos separados y entradas efectivas | [Auditoría](soporte/reports/semana13/auditoria.json) |
-| Datos y reservas conservados | [Carga y contratos](soporte/src/semana13_datos.py) |
-| Ausencia de fuga y de bloques reintroducidos | [Pruebas](soporte/tests/test_semana13.py) |
-| Ejecución completa, métricas y enlaces | [Verificación de entrega](soporte/reports/semana13/verificacion_entrega.json) |
+| Referencia idéntica a la anterior | [Reproducción](../reports/semana13/reproduccion.csv) |
+| Entrenamientos separados y entradas efectivas | [Auditoría](../reports/semana13/auditoria.json) |
+| Datos y reservas conservados | [Carga y contratos](../src/semana13_datos.py) |
+| Ausencia de fuga y de bloques reintroducidos | [Pruebas](../tests/test_semana13.py) |
+| Ejecución completa, métricas y enlaces | [Verificación de entrega](../reports/semana13/verificacion_entrega.json) |
 
 Estas comprobaciones validan la implementación, no la interpretación física de las fuentes ni la generalización a nuevas campañas.
 

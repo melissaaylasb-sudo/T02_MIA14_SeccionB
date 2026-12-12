@@ -223,11 +223,11 @@ md('''### 7.3 Acciones físicas y metodológicas
 
 ### 7.4 Documentación del experimento
 
-El [informe de experimentos](EXPERIMENTOS.md) desarrolla el sustento, las preguntas, el método, los resultados y las limitaciones de cada prueba, con enlaces al código y a las evidencias. Incluye las acciones físicas y el plan de despliegue de semana 14.
+El [informe de experimentos](soporte/documentos/EXPERIMENTOS.md) desarrolla el sustento, las preguntas, el método, los resultados y las limitaciones de cada prueba, con enlaces al código y a las evidencias. Incluye las acciones físicas y el plan de despliegue de semana 14.
 
 ### 7.5 Evidencia y reproducción
 
-Ejecutar todas las celdas con Python y las [dependencias](soporte/requirements.txt). Esta carpeta contiene todas las entradas y funciones necesarias. Los pasos de ejecución están en el [informe](EXPERIMENTOS.md#10-reproducción-y-evidencia).
+Ejecutar todas las celdas con Python y las [dependencias](soporte/requirements.txt). Esta carpeta contiene todas las entradas y funciones necesarias. Los pasos de ejecución están en el [informe](soporte/documentos/EXPERIMENTOS.md#10-reproducción-y-evidencia).
 
 [Catálogo del profesor](soporte/docs/semana13/Catalogo_Experimentos_Sprint4_PI2.docx) · [Protocolo](soporte/docs/semana13/protocolo.md) · [Configuración](soporte/config/semana13.json) · [Evidencia calculada](soporte/reports/semana13) · [Controles](soporte/tests/test_semana13.py)''')
 

@@ -1,4 +1,0 @@
-* text=auto
-# Entradas históricas: conservar bytes para verificar su procedencia.
-soporte/data/processed/preliminary/** -text whitespace=cr-at-eol
-soporte/reports/feature_engineering/** -text whitespace=cr-at-eol
