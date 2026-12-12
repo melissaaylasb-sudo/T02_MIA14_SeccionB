@@ -1,0 +1,9 @@
+{
+  "reservas_disjuntas": true,
+  "referencias_reproducidas": true,
+  "predicciones_completas_y_finitas": true,
+  "segmentos_reconcilian_MAE": true,
+  "imputacion_solo_entrenamiento": true,
+  "sin_busqueda_de_hiperparametros": true,
+  "avisos": []
+}

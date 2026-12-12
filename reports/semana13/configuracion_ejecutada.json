@@ -1,0 +1,61 @@
+{
+  "fecha_diseno": "2026-12-11",
+  "base_git": "beb2949",
+  "modelo": "XGBoost",
+  "semilla_principal": 42,
+  "semillas_sensibilidad": [
+    73129,
+    130363
+  ],
+  "semilla_permutacion": 104729,
+  "semilla_faltantes": 155921,
+  "repeticiones_permutacion": 100,
+  "repeticiones_faltantes": 50,
+  "tasas_faltantes": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "columnas_faltantes": [
+    "altura_fibra",
+    "ancho_fibra",
+    "altura_pivote"
+  ],
+  "umbral_MAE_N": 1.0,
+  "parametros": {
+    "n_estimators": 80,
+    "learning_rate": 0.05,
+    "max_depth": 2,
+    "min_child_weight": 1,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 1.0,
+    "n_jobs": 1,
+    "verbosity": 0
+  },
+  "bloques": {
+    "arquitectura": [
+      "celdas_y",
+      "longitud_fibras",
+      "numero_pivotes"
+    ],
+    "volumenes": [
+      "volumen_fibras",
+      "volumen_pivotes",
+      "volumen_probeta"
+    ]
+  },
+  "segmentos": [
+    "celdas_y",
+    "altura_fibra",
+    "altura_pivote"
+  ],
+  "criterio": "Contraste principal: sin bloque conjunto frente a completo, por configuracion. H3 requiere aumento de al menos 1 N en ablacion y permutacion global conjunta. Las ablaciones parciales y el protocolo por familia son diagnosticos secundarios. No seleccionar semillas, grupos ni hiperparametros con las reservas.",
+  "adopcion": "Una variante simplificada solo se propone si reduce al menos 1 N frente a completo y media por nivel en configuracion, no aumenta RMSE frente a ambas y no aumenta MAE por familia frente a completo. Resultado exploratorio, no validacion independiente.",
+  "tuning": "No se ejecuta una nueva busqueda. Se congelan los hiperparametros del XGBoost retenido; la ablacion reentrena pesos y arboles con las variables disponibles.",
+  "alcance": "Campana ya explorada. La media por nivel conserva el menor MAE principal como control; XGBoost es la referencia aprendida retenida. La PG final de semana 12 fue candidata no adoptada. Perturbaciones sinteticas no validan incertidumbre mecanica real."
+}

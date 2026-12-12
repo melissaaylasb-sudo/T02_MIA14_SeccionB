@@ -1,3 +1,15 @@
+# Entrega de la semana 13
+
+[**Abrir la carpeta de entrega: notebook, resumen y matriz**](entrega_semana13/)
+
+El sprint estudia la contribución de los bloques geométricos, los errores por grupos y la robustez ante entradas faltantes. Los resultados anteriores se conservan como antecedentes.
+
+[Catálogo del profesor](docs/semana13/Catalogo_Experimentos_Sprint4_PI2.docx) · [Avance de la semana 12](SEMANA_12.md)
+
+---
+
+## Documentación de los avances anteriores
+
 # Actividad: importancia de variables y matriz de consistencia
 
 ## Predicción de la carga de primera falla en estructuras pantográficas

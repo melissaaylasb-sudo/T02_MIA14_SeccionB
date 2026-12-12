@@ -1,0 +1,7 @@
+protocolo,bloque,delta_ablacion_N,delta_permutacion_N,cumple_umbral,contraste_H3
+configuracion,arquitectura,0.0,46.08516787543664,False,False
+configuracion,volumenes,-0.423815260667066,0.48838117311917756,False,False
+configuracion,arquitectura_y_volumenes,31.9643694129357,48.27096572206938,True,True
+familia,arquitectura,28.732283947284394,21.910447899451615,True,False
+familia,volumenes,-3.823994856614334,-3.0321108377309964,False,False
+familia,arquitectura_y_volumenes,27.721087810809784,19.909752989314143,True,False
