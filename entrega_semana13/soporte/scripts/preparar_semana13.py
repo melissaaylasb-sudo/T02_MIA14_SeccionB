@@ -236,5 +236,6 @@ n.metadata.kernelspec = {'display_name': 'Python 3', 'language': 'python', 'name
 n.metadata.language_info = {'name': 'python'}
 salida = RAIZ.parent/'13_Contribucion_Geometrica_Errores.ipynb'
 salida.parent.mkdir(parents=True, exist_ok=True)
-nbf.write(n, salida)
+with salida.open('w', encoding='utf-8', newline='\n') as archivo:
+    nbf.write(n, archivo)
 print(salida)

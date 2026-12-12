@@ -17,7 +17,8 @@ cliente = NotebookClient(n, timeout=1800, resources={'metadata': {'path': str(ra
 try:
     cliente.execute()
 finally:
-    nbformat.write(n, ruta)
+    with ruta.open('w', encoding='utf-8', newline='\n') as archivo:
+        nbformat.write(n, archivo)
 assert all(c.get('execution_count') is not None for c in n.cells if c.cell_type == 'code')
 assert not any(o.output_type == 'error' for c in n.cells if c.cell_type == 'code' for o in c.outputs)
 print('Notebook ejecutado integralmente sin errores', flush=True)

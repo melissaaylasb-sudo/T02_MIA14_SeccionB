@@ -255,7 +255,7 @@ def enlace_documento(coincidencia):
         destino = '../../' + destino
     return '](' + destino + ')'
 texto = re.sub(r'\]\(([^)]+)\)', enlace_documento, texto)
-(documentos/'EXPERIMENTOS.md').write_text(texto, encoding='utf-8')
+(documentos/'EXPERIMENTOS.md').write_text(texto, encoding='utf-8', newline='\n')
 (entrega/'README.md').write_text("""# Semana 13 · Geometría y análisis de errores
 
 ## [Abrir el notebook ejecutado](13_Contribucion_Geometrica_Errores.ipynb)
@@ -263,6 +263,6 @@ texto = re.sub(r'\]\(([^)]+)\)', enlace_documento, texto)
 [Documentación y soporte](soporte/)
 
 El notebook contiene código, tablas, gráficos e interpretaciones. El sustento y la documentación experimental están en el informe; las funciones y entradas, en `soporte/`.
-""", encoding='utf-8')
+""", encoding='utf-8', newline='\n')
 assert (documentos/'Matriz_y_operacionalizacion_tesis.docx').exists()
 print('README breve e informe independiente generados desde las métricas ejecutadas.')
